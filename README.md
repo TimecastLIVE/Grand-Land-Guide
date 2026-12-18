@@ -282,7 +282,8 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | Command | Description |
 | :--- | :--- |
 | `/sethome [home name]` | Set a home (up to **2 homes**, e.g. `/sethome base` and `/sethome farm`) |
-| `/home [home name]` | Teleport to a saved home (or run `/home` with no name to pick from the GUI) |
+| `/home [home name]` | Teleport to a saved home (opens GUI if you have 2 homes) |
+| `/homes` | Open the Homes GUI to view and click your saved homes |
 | `/removehome [home name]` | Delete a saved home (also `/delhome [home name]`) |
 | `/warp lobby` | Teleport to the server Lobby |
 | `/spawn` | Teleport to spawn |
