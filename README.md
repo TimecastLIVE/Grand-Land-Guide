@@ -283,12 +283,12 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | :--- | :--- |
 | `/sethome [home name]` | Set a home (up to **2 homes**, e.g. `/sethome base` and `/sethome farm`) |
 | `/home [home name]` | Teleport to a saved home (or run `/home` with no name to pick from the GUI) |
-| `/delhome [home name]` | Delete a saved home |
+| `/removehome [home name]` | Delete a saved home (also `/delhome [home name]`) |
 | `/warp lobby` | Teleport to the server Lobby |
 | `/spawn` | Teleport to spawn |
 | `/back` | Return to your previous location |
 | `/tpa <player>` / `/tpahere <player>` | Send a teleport request (60s window, 3s warmup) |
-| `/tpaccept` / `/tpdeny` / `/tpacancel` | Accept, deny, or cancel teleport requests |
+| `/tpaccept` / `/tpdeny` | Accept or deny teleport requests |
 
 ### Social & Communication
 | Command | Description |
