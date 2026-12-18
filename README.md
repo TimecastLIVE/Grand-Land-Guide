@@ -19,7 +19,7 @@ Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-ga
 10. [Vegas Casino (Lobby)](#10-vegas-casino-lobby)
 11. [MineChess (Lobby)](#11-minechess-lobby)
 12. [In-Game Calculator (CalcMod)](#12-in-game-calculator-calcmod)
-13. [Homes, Teleporting, Voice Chat & Essential Commands](#13-homes-teleporting-voice-chat--essential-commands)
+13. [Home, Teleporting, Voice Chat & Essential Commands](#13-home-teleporting-voice-chat--essential-commands)
 14. [Server Rules](#14-server-rules)
 
 ---
@@ -43,7 +43,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 
 | # | Rank | Cost | New Unlocks & Changes |
 | :-: | :--- | :---: | :--- |
-| 1 | **Peasant** | Free *(Start)* | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Homes (up to 2), Voice Chat, Essentials |
+| 1 | **Peasant** | Free *(Start)* | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
 | 2 | **Citizen** | **⛃250** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`) |
 | 3 | **Merchant** | **⛃10,000** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
@@ -277,19 +277,18 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 
 ---
 
-## 13. Homes, Teleporting, Voice Chat & Essential Commands
+## 13. Home, Teleporting, Voice Chat & Essential Commands
 
-### Homes & Teleporting
+### Home & Teleporting
 | Command | Description |
 | :--- | :--- |
-| `/sethome [home name]` | Set a home (up to **2 homes**, e.g. `/sethome base` and `/sethome farm`) |
-| `/home [home name]` | Teleport to a saved home (opens GUI if you have 2 homes) |
-| `/homes` | Open the Homes GUI to view and click your saved homes |
-| `/removehome [home name]` | Delete a saved home (also `/delhome [home name]`) |
+| `/sethome` | Set your home (beds also set your home) |
+| `/home` | Teleport to your saved home (costs **⛃5.00**; click chat or repeat to confirm) |
+| `/removehome` | Delete your saved home (also `/delhome`) |
 | `/warp lobby` | Teleport to the server Lobby |
 | `/spawn` | Teleport to spawn |
 | `/back` | Return to your previous location |
-| `/tpa <player>` / `/tpahere <player>` | Send a teleport request (60s window, 3s warmup) |
+| `/tpa <player>` / `/tpahere <player>` | Send a teleport request (costs **⛃5.00**; 60s window, 3s warmup) |
 | `/tpaccept` / `/tpdeny` | Accept or deny teleport requests |
 
 ### Social & Communication
