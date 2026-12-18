@@ -1,0 +1,335 @@
+# Grand Land — Official Player Guide
+
+Welcome to **Grand Land**, a survival economy Minecraft server!  
+Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-game for interactive, rank-aware help.
+
+---
+
+## Table of Contents
+
+1. [Getting Started & In-Game Help](#1-getting-started--in-game-help)
+2. [Rank Progression & Unlocks](#2-rank-progression--unlocks)
+3. [Jobs](#3-jobs)
+4. [Money & Economy](#4-money--economy)
+5. [Server Shop & Dynamic Pricing (Citizen+)](#5-server-shop--dynamic-pricing-citizen)
+6. [Player Orders (Citizen+)](#6-player-orders-citizen)
+7. [Auction House (Merchant+, Lobby Only)](#7-auction-house-merchant-lobby-only)
+8. [Item Insurance (Merchant+)](#8-item-insurance-merchant)
+9. [Land Claims & Daily Property Taxes](#9-land-claims--daily-property-taxes)
+10. [Vegas Casino (Lobby)](#10-vegas-casino-lobby)
+11. [MineChess (Lobby)](#11-minechess-lobby)
+12. [In-Game Calculator (CalcMod)](#12-in-game-calculator-calcmod)
+13. [Homes, Teleporting, Voice Chat & Essential Commands](#13-homes-teleporting-voice-chat--essential-commands)
+14. [Server Rules](#14-server-rules)
+
+---
+
+## 1. Getting Started & In-Game Help
+
+Every time you join Grand Land, the welcome message reminds you to use **`/info`** (or **`/help`** / **`/guide`**) to explore server features.
+
+- **`/info`** (or **`/help`** / **`/guide`**) — Opens a clickable menu tailored to your current rank. Features you haven't unlocked yet stay hidden until you rank up, and newly unlocked features show a **`(New!)`** badge.
+- **`/info <topic>`** — Jump straight to a specific guide (e.g., `/info jobs`, `/info claims`, `/info shop`, `/info casino`, `/info chess`, `/info calc`).
+- **`/wiki`** — Displays a clickable link in chat to this online guide.
+- **`/motd`** — Re-displays the join welcome message at any time.
+- **`/warp lobby`** — Teleports you to the Lobby (home to the Auction House, Casino, and Chess Arena).
+
+---
+
+## 2. Rank Progression & Unlocks
+
+Earn currency (**`⛃`**) and rank up to unlock new server features and shop tiers!  
+When you have enough money, auto-rankup will prompt you to confirm — or run **`/rankup`** directly.
+
+| # | Rank | Cost | New Unlocks & Changes |
+| :-: | :--- | :---: | :--- |
+| 1 | **Peasant** | Free *(Start)* | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Homes (up to 2), Voice Chat, Essentials |
+| 2 | **Citizen** | **⛃250** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`) |
+| 3 | **Merchant** | **⛃10,000** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
+| 4 | **Enchanter** | **⛃15,000** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
+| 5 | **Industrialist** | **⛃100,000** | **Redstone & Automation** category unlocked in `/shop` |
+| 6 | **Tycoon** | **⛃1,000,000** | Top prestige rank (`[Tycoon]`). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
+
+### Rank Commands
+- **`/rankinfo`** — View your current rank, next rank, and progress bar.
+- **`/rankup`** — Confirm ranking up once you meet the cost requirement.
+- **`/rankcost`** — Quick reference of all rank-up costs.
+
+---
+
+## 3. Jobs
+
+*Available from: **Peasant** (Starting Rank)*
+
+Jobs pay you automatically for playing Minecraft — mining, chopping wood, building, digging, farming, hunting, fishing, crafting, enchanting, brewing, and exploring!
+
+- Every player is auto-joined into core jobs on login (**Miner, Woodcutter, Builder, Digger, Farmer, Hunter, Fisherman, WeaponSmith, Brewer**), and you can also join **Crafter, Enchanter, and Explorer**.
+- Higher-value actions (like mining diamonds vs. stone) pay more money and XP.
+- As your job level increases (up to Level 200), your payouts grow.
+- **Merchant+ Perk:** Merchants and higher ranks receive **+20% Jobs XP** across all jobs!
+- **Daily Quests:** Reset daily at **04:00** server time, with **1 free skip** per day.
+- **Anti-Exploit Rules:** Newly placed blocks have a 3-second cooldown before paying out. Players can track up to 20 furnaces, 15 blast furnaces, 15 smokers, and 20 brewing stands for smelt/brew payouts. Leaving a job drops 30% of its progress if you rejoin later (unless at max level).
+
+### Job Commands
+| Command | Description |
+| :--- | :--- |
+| `/jobs browse` | Open the Jobs GUI to view all jobs and payouts |
+| `/jobs join <job>` | Join a job |
+| `/jobs leave <job>` | Leave a job |
+| `/jobs info <job>` | View detailed payouts for a specific job |
+| `/jobs stats` | Check your current job levels and XP |
+| `/jobs quests` | View and manage your daily job quests |
+
+---
+
+## 4. Money & Economy
+
+Grand Land's currency is **`⛃`** (powered by CMI Economy).
+
+- **Shorthand Support:** Commands like `/pay` support suffixes such as `k` (thousand) and `m` (million) — e.g., `/pay Steve 2.5k`.
+- **Minimum Payment:** `⛃0.50` per `/pay` transaction (0% `/pay` tax).
+
+### Economy Commands
+| Command | Description |
+| :--- | :--- |
+| `/balance` | Check your current balance |
+| `/pay <player> <amount>` | Send money to another player (works offline too) |
+| `/baltop` | View the richest players on the server |
+
+### Ways to Make Money
+1. **Jobs** *(Peasant+)* — Steady income from everyday gameplay and daily quests.
+2. **Server Shop** *(Citizen+)* — Sell farmed, mined, or crafted goods in the Global Dynamic Market.
+3. **Player Orders** *(Citizen+)* — Fulfill other players' buy orders (often higher than shop prices).
+4. **Auction House** *(Merchant+, Lobby)* — Sell enchanted gear, rare armor trims, written books, and bundles to other players.
+5. **Casino & Chess** *(Lobby)* — Win Chess matches (`⛃100` win / `⛃50` tie) or test your luck at the Vegas Casino.
+6. **Player Services & Trade** — Build mega-farms, sell custom builds, or take odd jobs from other players.
+
+---
+
+## 5. Server Shop & Dynamic Pricing (Citizen+)
+
+*Unlocked at: **Citizen** (`⛃250`)*
+
+The Server Shop is a **Global Dynamic Market** designed to reward building farms, factories, and trading with other players.
+
+### Shop Commands
+| Command | Description |
+| :--- | :--- |
+| `/shop` | Open the main Server Shop GUI (Left-Click to buy, Right-Click to sell) |
+| `/sellgui` | Open a chest GUI — drop in items and close it to sell everything at once |
+| `/sellall` | Quickly sell all matching items in your inventory |
+
+### Dynamic Pricing Mechanics
+- Prices dynamically float between **-50% and +50%** of their base value based on server-wide buying and selling.
+- Selling large quantities of an item lowers its price; buying raises it.
+- **Price Restoration:** Prices gradually recover by **0.2% every 22 minutes** (taking ~3.5–4 days to return from `-50%` back to baseline).
+- **Damaged Items:** Damaged tools and armor can still be sold, valued at **`base price × durability% × 85%`**.
+- **Consistent Rates:** Every player receives the exact same market rate — no hidden rank sell multipliers.
+
+### Shop Categories by Rank
+- **Citizen:** Building *(Natural, Stone, Wood, Decorative Blocks)*, Farming *(Crops, Food)*, Decoration *(Decorative, Dyes)*, Combat *(Armor, Weapons, Tools)*, Mobs *(Mob Drops, Spawners)*, Resources, Storage, Music, Misc.
+- **Enchanter (`⛃15,000`):** Unlocks **Magic, Enchanting & Potions**.
+- **Industrialist (`⛃100,000`):** Unlocks **Redstone & Automation** (found under Combat/Tools → Redstone).
+
+---
+
+## 6. Player Orders (Citizen+)
+
+*Unlocked at: **Citizen** (`⛃250`)*
+
+Player Orders let you post buy requests for items you need — or fulfill other players' orders for instant cash.
+
+- **Command:** `/order`
+- **Active Limit:** Up to **50** simultaneous active orders per player.
+- **Order Tax:** **0%** — sellers receive 100% of the listed payout.
+- **Expiry:** Unfilled orders expire after **30 days** and automatically refund the remaining funds.
+- **Announcements:** New buy orders are broadcast in chat so players can spot profitable trades immediately!
+
+---
+
+## 7. Auction House (Merchant+, Lobby Only)
+
+*Unlocked at: **Merchant** (`⛃10,000`) — Accessible in the **Lobby** (`/warp lobby`)*
+
+The Auction House is the best place to buy and sell unique items that the Server Shop doesn't cover well: enchanted tools/armor, rare armor trims, written books, shulker bundles, and collectibles.
+
+### Auction House Commands (in Lobby)
+| Command | Description |
+| :--- | :--- |
+| `/ah` | Browse and purchase player-listed auctions |
+| `/ah sell <price> [amount]` | List the item in your hand (supports `K`/`M` shorthand, e.g. `/ah sell 5k`) |
+| `/ah sell` | Open the interactive Sell GUI |
+| `/ah selling` | View and manage your active listings |
+| `/ah expired` | Claim unsold expired items |
+| `/ah purchased` | Claim items you have purchased |
+| `/ah search <query>` | Search listings by item name |
+| `/ah history` | View your past sales history |
+| `/ah claim` | Claim pending auction earnings |
+
+### Limits & Timers
+- **Maximum Active Listings:** Up to **100** items at once.
+- **Listing Duration:** **2 days** (48 hours).
+- **Expired / Purchased Storage:** Held for **7 days** before permanent deletion — be sure to retrieve your items!
+
+---
+
+## 8. Item Insurance (Merchant+)
+
+*Unlocked at: **Merchant** (`⛃10,000`)*
+
+Protect your inventory from loss on death! Ideal before venturing into the End, raiding an Ancient City, or working around lava.
+
+- **Command:** `/insurance`
+- **Cost:** **`⛃200` per day**, prorated to the duration you pick.
+- **Available Durations:** `30 seconds`, `1 minute`, `5 minutes`, `30 minutes`, `1 hour`, `1 day`, or `1 week`.
+
+---
+
+## 9. Land Claims & Daily Property Taxes
+
+*Available from: **Peasant** (Starting Rank)*
+
+Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64` to `319`) and **GDTaxRunner** for daily property taxes.
+
+### Creating a Claim
+1. Hold a **Feather** in your hotbar.
+2. **Right-click** the ground at one corner of your desired area.
+3. **Right-click** the opposite diagonal corner.
+4. Open chat and click **`[Confirm]`** to purchase and create the claim.
+
+### Inspecting a Claim
+- Hold a **Stick** and **Right-click** any block to see whether it is claimed and who owns it.
+
+### Claim Limits & Costs
+| Setting | Value |
+| :--- | :--- |
+| Minimum basic claim size | `5 × 5` blocks |
+| Maximum basic claim size | `128 × 128` blocks (16,384 blocks) |
+| Initial claim blocks | `120` blocks |
+| Accrued claim blocks | `120` blocks/hour (up to `16,384` max accrued) |
+| Block purchase / refund price | **`⛃0.75`** per block (100% refunded on abandon) |
+
+### Claim Management Commands
+| Command | Description |
+| :--- | :--- |
+| `/claiminfo` | View details and tax status for the claim you are standing in |
+| `/claimlist` | List all of your claims and their coordinates |
+| `/trust <player> builder` | Give a player full build & container access in your claim |
+| `/trust <player> container` | Allow a player to open chests, furnaces, and doors |
+| `/trust <player> accessor` | Allow a player to use doors, buttons, levers, and beds |
+| `/untrust <player>` | Remove a player's trust in your claim |
+| `/cf` | Customize claim protection flags while standing in your claim |
+| `/abandonclaim` | Delete the claim you are standing in and refund `⛃0.75/block` |
+
+### Daily Property Taxes
+- **Collection Schedule:** Deducted automatically every day at **midnight (`00:00` server time)** directly from your personal balance (whether you are online or offline).
+- **Standard Tax Rate (Peasant – Industrialist):** **`⛃0.10`** per claim block per day.
+- **Tycoon Tax Rate:** **`⛃0.30`** per claim block per day.
+- **Unpaid Taxes:** If your balance cannot cover taxes, your claim enters delinquency. After **7 days** unpaid, the claim is **frozen**; after **7 additional days** frozen, the claim is **deleted**.
+- **No Inactivity Expiration:** Claims never expire just from being offline — as long as your property taxes are paid, your land stays protected.
+
+---
+
+## 10. Vegas Casino (Lobby)
+
+*Available from: **Peasant** (Starting Rank) — Visit the Casino in the Lobby (`/warp lobby`) or run `/vegas`*
+
+- **Chips:** Casino games use glowing Sunflower chips in denominations from **`⛃1`** up to **`⛃100,000`**.
+- **0% Chip Tax:** Buying and cashing out chips has **0% tax** (right-click chips in the main Casino GUI to sell them back).
+- **Progressive Jackpot:** Activates after 20 games played — singleplayer bets feed into a shared server-wide jackpot!
+- **Games Available:** Blackjack, Roulette, Poker, Slots/Drums, Crash, Minesweeper, Dice, Lottery, Pyramid, Stairs, Classic, Dead Man's Chest, Rock Paper Scissors, and Tic-Tac-Toe.
+
+---
+
+## 11. MineChess (Lobby)
+
+*Available from: **Peasant** (Starting Rank) — Play in the Lobby Chess Arena (`/warp lobby`)*
+
+Challenge another player to full 3D Chess right inside Minecraft!
+
+- **Join:** Head to the Lobby Chess Arena or use `/minechess join <arena>`.
+- **Controls:** Hold the **`[Select Piece]`** item:
+  - **Left-Click** a piece to select it (valid moves highlight with green particles).
+  - **Right-Click** a valid square to move.
+- **Match Timers:** **40 seconds** per turn, **60 minutes** max match duration.
+- **Leave:** Right-click the **`[Leave]`** door item or run `/minechess leave`.
+- **Rewards** *(matches lasting at least 60 seconds)*:
+  - **Winner:** **`⛃100`**
+  - **Tie / Stalemate:** **`⛃50`** each
+
+---
+
+## 12. In-Game Calculator (CalcMod)
+
+*Available from: **Peasant** (Starting Rank)*
+
+Run Minecraft-specific math directly in chat using **`/calc`**!
+
+| Command | What It Does |
+| :--- | :--- |
+| `/calc <expression>` | Standard math (`+`, `-`, `*`, `/`, `^`, `%`, parentheses) |
+| `/calc sb <items>` | Convert an item count into Shulker Boxes + Stacks + Items |
+| `/calc st <items>` | Convert an item count into Stacks + Remainder |
+| `/calc craft <item> <amount>` | Calculate total crafting ingredients |
+| `/calc nether` / `/calc overworld` | Calculate Nether ↔ Overworld portal linking coordinates |
+| `/calc rates <items> <seconds>` | Compute farm rates (items per hour) |
+| `/calc random <min> <max>` | Generate a random number |
+| `/calc comp <power>` | Find container items needed for a Comparator signal strength |
+| `/calc barter <gold>` | Estimate Piglin bartering drops |
+| `/calc distance <x1> <z1> <x2> <z2>` | Measure travel distance |
+| `/calc hopper <seconds>` | Calculate Etho hopper clock item count |
+| `/calc repeater <seconds>` | Calculate repeater ticks/delay |
+| `/calc help` | View all built-in functions & dynamic variables |
+
+---
+
+## 13. Homes, Teleporting, Voice Chat & Essential Commands
+
+### Homes & Teleporting
+| Command | Description |
+| :--- | :--- |
+| `/sethome [name]` | Set a home (up to **2 homes**; interacting with a bed also sets `Home`) |
+| `/home [name]` | Teleport to a home (opens GUI if you have multiple) |
+| `/delhome <name>` | Delete a saved home |
+| `/warp lobby` | Teleport to the server Lobby |
+| `/spawn` | Teleport to spawn |
+| `/back` | Return to your previous location |
+| `/tpa <player>` / `/tpahere <player>` | Send a teleport request (60s window, 3s warmup) |
+| `/tpaccept` / `/tpdeny` / `/tpacancel` | Accept, deny, or cancel teleport requests |
+
+### Social & Communication
+| Command | Description |
+| :--- | :--- |
+| `/msg <player> <message>` | Send a private message |
+| `/r <message>` | Reply to the last private message |
+| `/mail send <player> <message>` | Send mail to an offline player |
+| `/afk` | Toggle AFK status |
+| `/list` | View online players |
+
+### Proximity Voice Chat
+- Grand Land runs **Simple Voice Chat** with **Voice Physics** (realistic directional audio & acoustics).
+- Installing the optional Simple Voice Chat client mod lets you speak and listen with nearby players in-game.
+
+---
+
+## 14. Server Rules
+
+Run **`/rules`** in-game at any time to view the server rules:
+
+1. No griefing
+2. No spamming (including full-caps spam)
+3. No advertising
+4. No cursing / constant cursing
+5. No trolling or flaming
+6. No banned items
+7. No asking for OP, ranks, or free items
+8. Respect all players
+9. Obey staff
+10. No racist or sexist remarks
+11. No hacked clients or unfair mods
+12. No 1×1 pillar towers
+13. No builds near spawn
+
+---
+
+*Need help in-game? Type **`/info`**, **`/help`**, or **`/wiki`** anytime!*
