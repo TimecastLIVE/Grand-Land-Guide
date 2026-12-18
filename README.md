@@ -204,7 +204,8 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 ### Claim Management Commands
 | Command | Description |
 | :--- | :--- |
-| `/claiminfo` | View details, size, and owner for the claim you are standing in |
+| `/claiminfo` | View settings & owner for the claim you are standing in (click **`[DETAILS]`** for size, area, and corner coordinates) |
+| `/playerinfo` | Check your claim block balance (accrued, bonus, and remaining) |
 | `/claimlist` | List all of your claims and their coordinates |
 | `/trust <player> builder` | Give a player full build & container access in your claim |
 | `/trust <player> container` | Allow a player to open chests, furnaces, and doors |
