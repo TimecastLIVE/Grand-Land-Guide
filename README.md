@@ -74,7 +74,6 @@ Every player on Grand Land automatically has **every job active by default**, an
 | :--- | :--- |
 | `/jobs stats` | Check your current job levels and XP progress |
 | `/jobs quests` | View and manage your daily job quests |
-| `/jobs browse` | Open the Jobs GUI to browse jobs and see what pays |
 | `/jobs info <job>` | View detailed payouts for a specific job |
 
 ---
@@ -153,14 +152,10 @@ The Auction House is the best place to buy and sell unique items that the Server
 ### Auction House Commands (in Lobby)
 | Command | Description |
 | :--- | :--- |
-| `/ah` | Browse and purchase player-listed auctions |
+| `/ah` | Browse, purchase, and retrieve expired/purchased items in the Auction House GUI |
 | `/ah sell <price> [amount]` | List the item in your hand (supports `K`/`M` shorthand, e.g. `/ah sell 5k`) |
 | `/ah sell` | Open the interactive Sell GUI |
 | `/ah selling` | View and manage your active listings |
-| `/ah expired` | Claim unsold expired items |
-| `/ah purchased` | Claim items you have purchased |
-| `/ah search <query>` | Search listings by item name |
-| `/ah history` | View your past sales history |
 | `/ah claim` | Claim pending auction earnings |
 
 ### Limits & Timers
@@ -229,12 +224,13 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 
 ## 10. Vegas Casino (Lobby)
 
-*Available from: **Peasant** (Starting Rank) — Visit the Casino in the Lobby (`/warp lobby`) or run `/vegas`*
+*Available from: **Peasant** (Starting Rank) — Visit the Casino tables in the Lobby (`/warp lobby`)*
 
+- **Playing:** Head to the Lobby Casino room and right-click any casino table to open the game menu (physical tables only — remote `/vegas` menu is disabled).
 - **Chips:** Casino games use glowing Sunflower chips in denominations from **`⛃1`** up to **`⛃100,000`**.
-- **0% Chip Tax:** Buying and cashing out chips has **0% tax** (right-click chips in the main Casino GUI to sell them back).
+- **0% Chip Tax:** Buying and cashing out chips has **0% tax** (right-click chips in the table GUI to sell them back).
 - **Progressive Jackpot:** Activates after 20 games played — singleplayer bets feed into a shared server-wide jackpot!
-- **Games Available:** Blackjack, Roulette, Poker, Slots/Drums, Crash, Minesweeper, Dice, Lottery, Pyramid, Stairs, Classic, Dead Man's Chest, Rock Paper Scissors, and Tic-Tac-Toe.
+- **Games Available:** Blackjack, Roulette, Poker, Slots/Drums, Crash, Minesweeper, Dice, Lottery, Pyramid, Stairs, Classic, Dead Man's Chest, Rock Paper Scissors, Tic-Tac-Toe, Tower, and Treasures.
 
 ---
 
@@ -249,7 +245,7 @@ Challenge another player to full 3D Chess right inside Minecraft!
   - **Left-Click** a piece to select it (valid moves highlight with green particles).
   - **Right-Click** a valid square to move.
 - **Match Timers:** **40 seconds** per turn, **60 minutes** max match duration.
-- **Leave:** Right-click the **`[Leave]`** door item or run `/minechess leave`.
+- **Leave:** Right-click the **`[Leave]`** iron door item in your hotbar to exit the arena.
 - **Rewards** *(matches lasting at least 60 seconds)*:
   - **Winner:** **`⛃100`**
   - **Tie / Stalemate:** **`⛃50`** each
@@ -285,7 +281,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 ### Homes & Teleporting
 | Command | Description |
 | :--- | :--- |
-| `/sethome [name]` | Set a home (up to **2 homes**; interacting with a bed also sets `Home`) |
+| `/sethome [name]` | Set a home (up to **2 homes**) |
 | `/home [name]` | Teleport to a home (opens GUI if you have multiple) |
 | `/delhome <name>` | Delete a saved home |
 | `/warp lobby` | Teleport to the server Lobby |
