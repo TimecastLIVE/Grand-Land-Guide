@@ -61,24 +61,21 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 
 *Available from: **Peasant** (Starting Rank)*
 
-Jobs pay you automatically for playing Minecraft — mining, chopping wood, building, digging, farming, hunting, fishing, crafting, enchanting, brewing, and exploring!
+Every player on Grand Land automatically has **every job active by default**, and payouts/XP are balanced around that — so you don't need to worry about picking, joining, or switching jobs. Just play Minecraft normally (mining, chopping wood, building, digging, farming, hunting, fishing, smelting, brewing, and more) and you'll earn money and XP automatically!
 
-- Every player is auto-joined into core jobs on login (**Miner, Woodcutter, Builder, Digger, Farmer, Hunter, Fisherman, WeaponSmith, Brewer**), and you can also join **Crafter, Enchanter, and Explorer**.
 - Higher-value actions (like mining diamonds vs. stone) pay more money and XP.
-- As your job level increases (up to Level 200), your payouts grow.
+- As your job levels increase (up to Level 200), your payouts grow.
 - **Merchant+ Perk:** Merchants and higher ranks receive **+20% Jobs XP** across all jobs!
 - **Daily Quests:** Reset daily at **04:00** server time, with **1 free skip** per day.
-- **Anti-Exploit Rules:** Newly placed blocks have a 3-second cooldown before paying out. Players can track up to 20 furnaces, 15 blast furnaces, 15 smokers, and 20 brewing stands for smelt/brew payouts. Leaving a job drops 30% of its progress if you rejoin later (unless at max level).
+- **Anti-Exploit Rules:** Newly placed blocks have a 3-second cooldown before paying out. Players can track up to 20 furnaces, 15 blast furnaces, 15 smokers, and 20 brewing stands for smelt/brew payouts.
 
-### Job Commands
+### Useful Job Commands
 | Command | Description |
 | :--- | :--- |
-| `/jobs browse` | Open the Jobs GUI to view all jobs and payouts |
-| `/jobs join <job>` | Join a job |
-| `/jobs leave <job>` | Leave a job |
-| `/jobs info <job>` | View detailed payouts for a specific job |
-| `/jobs stats` | Check your current job levels and XP |
+| `/jobs stats` | Check your current job levels and XP progress |
 | `/jobs quests` | View and manage your daily job quests |
+| `/jobs browse` | Open the Jobs GUI to browse jobs and see what pays |
+| `/jobs info <job>` | View detailed payouts for a specific job |
 
 ---
 
