@@ -171,7 +171,7 @@ The Auction House is the best place to buy and sell unique items that the Server
 
 Protect your inventory from loss on death! Ideal before venturing into the End, raiding an Ancient City, or working around lava.
 
-- **Command:** `/insurance`
+- **Commands:** `/insurance` *(opens purchase menu and prints remaining time in chat)* · `/insurancetime` *(also `/itime` — check remaining coverage duration anytime; you'll also get a login heads-up when under 24 hours remain)*
 - **Cost:** **`⛃200` per day**, prorated to the duration you pick.
 - **Available Durations:** `30 seconds`, `1 minute`, `5 minutes`, `30 minutes`, `1 hour`, `1 day`, or `1 week`.
 
