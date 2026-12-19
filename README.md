@@ -288,7 +288,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/removehome` | Delete your saved home (also `/delhome`) |
 | `/warp lobby` | Teleport to the server Lobby |
 | `/spawn` | Teleport to spawn |
-| `/back` | Return to your previous location |
+| `/back` | Return to your previous location *(one-time use per teleport; not saved after `/spawn`)* |
 | `/tpa <player>` / `/tpahere <player>` | Send a teleport request (costs **⛃5.00**; 60s window, 3s warmup) |
 | `/tpaccept` / `/tpdeny` | Accept or deny teleport requests |
 
