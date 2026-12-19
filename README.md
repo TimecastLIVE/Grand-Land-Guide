@@ -289,7 +289,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/warp lobby` | Teleport to the server Lobby |
 | `/spawn` | Teleport to spawn |
 | `/back` | Return to your previous location *(one-time use per teleport; not saved after `/spawn`)* |
-| `/tpa <player>` / `/tpahere <player>` | Send a teleport request (costs **⛃5.00**; 60s window, 3s warmup) |
+| `/tpa <player>` / `/tpahere <player>` | Send a teleport request (same rank fee as `/home`: **Peasant `⛃5`** → **Tycoon `⛃500`**; **the sender pays, only when the request is accepted** — declined/expired requests are free; refunded if the teleport doesn't happen; 60s window, 3s warmup) |
 | `/tpaccept` / `/tpdeny` | Accept or deny teleport requests |
 
 ### Social & Communication
