@@ -301,6 +301,12 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/afk` | Toggle AFK status |
 | `/list` | View online players |
 
+### Inventory & Quality of Life
+| Feature / Command | Description |
+| :--- | :--- |
+| `/autorefill [on\|off\|status]` | Toggle automatic main-hand & off-hand stack refill (and broken tool replacement) from your inventory |
+| **ChestSort** | Double-click an empty slot inside a chest, barrel, shulker box, or inventory to sort items |
+
 ### Proximity Voice Chat
 - Grand Land runs **Simple Voice Chat** with **Voice Physics** (realistic directional audio & acoustics).
 - Installing the optional Simple Voice Chat client mod lets you speak and listen with nearby players in-game.
