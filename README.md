@@ -41,14 +41,14 @@ Every time you join Grand Land, the welcome message reminds you to use **`/info`
 Earn currency (**`⛃`**) and rank up to unlock new server features and shop tiers!  
 When you have enough money, auto-rankup will prompt you to confirm — or run **`/rankup`** directly.
 
-| # | Rank | Cost | `/home` Fee | New Unlocks & Changes |
-| :-: | :--- | :---: | :---: | :--- |
-| 1 | **Peasant** | Free *(Start)* | **`⛃5`** | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`) |
-| 3 | **Merchant** | **⛃10,000** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
-| 4 | **Enchanter** | **⛃15,000** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
-| 5 | **Industrialist** | **⛃100,000** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop` |
-| 6 | **Tycoon** | **⛃1,000,000** | **`⛃500`** | Top prestige rank (`[Tycoon]`). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
+| # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
+| :-: | :--- | :---: | :---: | :---: | :--- |
+| 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`) |
+| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
+| 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
+| 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop` |
+| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
 
 ### Rank Commands
 - **`/rankinfo`** — View your current rank, next rank, and progress bar.
