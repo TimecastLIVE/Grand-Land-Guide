@@ -66,6 +66,7 @@ Every player on Grand Land automatically has **every job active by default**, an
 - Higher-value actions (like mining diamonds vs. stone) pay more money and XP.
 - As your job levels increase (up to Level 200), your payouts grow.
 - **Merchant+ Perk:** Merchants and higher ranks receive **+20% Jobs XP** across all jobs!
+- **Landowner Perk:** Working inside your **own active, paid-up claim** grants **+10% Jobs cash & +10% Jobs XP** (owner-only; pauses if your claim is past due).
 - **Daily Quests:** Reset daily at **04:00** server time, with **1 free skip** per day.
 - **Anti-Exploit Rules:** Newly placed blocks have a 3-second cooldown before paying out. Players can track up to 20 furnaces, 15 blast furnaces, 15 smokers, and 20 brewing stands for smelt/brew payouts.
 
@@ -221,6 +222,13 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 - **Unpaid Taxes:** If your balance cannot cover taxes, your claim enters delinquency. After **7 days** unpaid, the claim is **frozen**; after **7 additional days** frozen, the claim is **deleted**.
 - **No Inactivity Expiration:** Claims never expire just from being offline — as long as your property taxes are paid, your land stays protected.
 
+### Landowner Perks & Leaderboard
+Owning and keeping your land paid up unlocks real bonuses:
+- **15% Off `/home`:** If your `/home` is set inside your own paid-up claim, `/home` costs **15% less** (e.g., Peasant `⛃4.25`, Citizen `⛃17`, Merchant `⛃42.50`, Enchanter `⛃85`, Industrialist `⛃212.50`, Tycoon `⛃425`).
+- **+10% On-Claim Jobs Bonus:** While standing inside your own paid-up claim, you earn **+10% Jobs cash and +10% Jobs XP** (owner-only).
+- **Past-Due Rule:** Both perks pause immediately if the claim has unpaid property tax debt, and resume as soon as taxes are paid.
+- **Landowners Leaderboard (`/landtop`):** Run **`/landtop [blocks|paid|tax] [page]`** to see the biggest landowners, highest lifetime taxpayers, and top daily property tax bills alongside your own standing!
+
 ---
 
 ## 10. Vegas Casino (Lobby)
@@ -283,7 +291,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | Command | Description |
 | :--- | :--- |
 | `/sethome` | Set your home (beds also set your home) |
-| `/home` | Teleport to your saved home (click chat or repeat to confirm; fee scales by rank: **Peasant `⛃5`**, **Citizen `⛃20`**, **Merchant `⛃50`**, **Enchanter `⛃100`**, **Industrialist `⛃250`**, **Tycoon `⛃500`**) |
+| `/home` | Teleport to your saved home (click chat or repeat to confirm; fee scales by rank: **Peasant `⛃5`**, **Citizen `⛃20`**, **Merchant `⛃50`**, **Enchanter `⛃100`**, **Industrialist `⛃250`**, **Tycoon `⛃500`** — **15% off** if your home is inside your own paid-up claim!) |
 | `/homecost` | View the full `/home` rank fee ladder and your current cost |
 | `/removehome` | Delete your saved home (also `/delhome`) |
 | `/warp lobby` | Teleport to the server Lobby |
