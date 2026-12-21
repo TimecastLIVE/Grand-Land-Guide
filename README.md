@@ -48,7 +48,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop` |
-| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
+| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
 
 ### Rank Commands
 - **`/rankinfo`** — View your current rank, next rank, and progress bar.
