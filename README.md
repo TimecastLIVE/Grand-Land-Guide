@@ -48,7 +48,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop`, **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop`, **+10% Shop Sell bonus** |
-| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **+15% Shop Sell bonus**, **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
+| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **+15% Shop Sell bonus**, **Remote Ender Chest** (`/echest`, `⛃100`/use), **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
 
 ### Rank Commands
 - **`/rankinfo`** — View your current rank, next rank, and progress bar.
@@ -313,6 +313,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | Feature / Command | Description |
 | :--- | :--- |
 | `/autorefill [on\|off\|status]` | Toggle automatic main-hand & off-hand stack refill (and broken tool replacement) from your inventory |
+| `/echest` *(Tycoon)* | Open your Ender Chest from anywhere (`⛃100` per use; aliases `/enderchest`, `/ender`) |
 | **ChestSort** | Double-click an empty slot inside a chest, barrel, shulker box, or inventory to sort items |
 
 ### Proximity Voice Chat
