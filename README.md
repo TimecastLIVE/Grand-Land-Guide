@@ -14,7 +14,7 @@ Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-ga
 5. [Server Shop & Dynamic Pricing (Citizen+)](#5-server-shop--dynamic-pricing-citizen)
 6. [Player Orders (Citizen+)](#6-player-orders-citizen)
 7. [Auction House (Merchant+, Lobby Only)](#7-auction-house-merchant-lobby-only)
-8. [Item Insurance (Merchant+)](#8-item-insurance-merchant)
+8. [Item Insurance (Citizen+)](#8-item-insurance-citizen)
 9. [Land Claims & Daily Property Taxes](#9-land-claims--daily-property-taxes)
 10. [Vegas Casino (Lobby)](#10-vegas-casino-lobby)
 11. [MineChess (Lobby)](#11-minechess-lobby)
@@ -44,8 +44,8 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`) |
-| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), Item Insurance (`/insurance`), **+20% Jobs XP** across all jobs |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`), Item Insurance (`/insurance`) |
+| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **+20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop` |
 | 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
@@ -166,9 +166,9 @@ The Auction House is the best place to buy and sell unique items that the Server
 
 ---
 
-## 8. Item Insurance (Merchant+)
+## 8. Item Insurance (Citizen+)
 
-*Unlocked at: **Merchant** (`⛃10,000`)*
+*Unlocked at: **Citizen** (`⛃250`)*
 
 Protect your inventory from loss on death! Ideal before venturing into the End, raiding an Ancient City, or working around lava.
 
