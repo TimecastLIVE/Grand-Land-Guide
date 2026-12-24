@@ -45,10 +45,10 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
 | 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`), Item Insurance (`/insurance`) |
-| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **+20% Jobs XP** across all jobs |
-| 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop` |
-| 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop` |
-| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
+| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
+| 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop`, **+7.5% Shop Sell bonus** |
+| 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop`, **+10% Shop Sell bonus** |
+| 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **+15% Shop Sell bonus**, **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
 
 ### Rank Commands
 - **`/rankinfo`** — View your current rank, next rank, and progress bar.
@@ -65,7 +65,7 @@ Every player on Grand Land automatically has **every job active by default**, an
 
 - Higher-value actions (like mining diamonds vs. stone) pay more money and XP.
 - As your job levels increase (up to Level 200), your payouts grow.
-- **Merchant+ Perk:** Merchants and higher ranks receive **+20% Jobs XP** across all jobs!
+- **Merchant+ Perk:** Merchants and higher ranks receive **+10% Jobs cash & +20% Jobs XP** across all jobs!
 - **Landowner Perk:** Working inside your **own active, paid-up claim** grants **+10% Jobs cash & +10% Jobs XP** (owner-only; pauses if your claim is past due).
 - **Daily Quests:** Reset daily at **04:00** server time, with **1 free skip** per day.
 - **Anti-Exploit Rules:** Newly placed blocks have a 3-second cooldown before paying out. Players can track up to 20 furnaces, 15 blast furnaces, 15 smokers, and 20 brewing stands for smelt/brew payouts.
@@ -121,7 +121,7 @@ The Server Shop is a **Global Dynamic Market** designed to reward building farms
 - Selling large quantities of an item lowers its price; buying raises it.
 - **Price Restoration:** Prices gradually recover by **0.2% every 22 minutes** (taking ~3.5–4 days to return from `-50%` back to baseline).
 - **Damaged Items:** Damaged tools and armor can still be sold, valued at **`base price × durability% × 85%`**.
-- **Consistent Rates:** Every player receives the exact same market rate — no hidden rank sell multipliers.
+- **Rank Sell Bonuses:** Higher ranks earn a bonus on all shop sales — **Merchant `+5%`**, **Enchanter `+7.5%`**, **Industrialist `+10%`**, **Tycoon `+15%`**.
 
 ### Shop Categories by Rank
 - **Citizen:** Building *(Natural, Stone, Wood, Decorative Blocks)*, Farming *(Crops, Food)*, Decoration *(Decorative, Dyes)*, Combat *(Armor, Weapons, Tools)*, Mobs *(Mob Drops, Spawners)*, Resources, Storage, Music, Misc.
