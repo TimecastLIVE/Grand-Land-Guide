@@ -338,6 +338,7 @@ Run **`/rules`** in-game at any time to view the server rules:
 11. No hacked clients or unfair mods
 12. No 1×1 pillar towers
 13. No builds near spawn
+14. **Economy Exploits:** Discovered exploits in the economy must be reported immediately. Exploits may only be used once reported, and cannot benefit you in excess of **`⛃20,000`**. An exploit is defined as a mechanic, feature, or item value that provides an obviously unintended monetary gain (e.g., free items in `/shop`, or overpriced items relative to similar ones of equal rarity).
 
 ---
 
