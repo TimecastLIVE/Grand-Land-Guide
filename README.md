@@ -14,13 +14,14 @@ Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-ga
 5. [Server Shop & Dynamic Pricing (Citizen+)](#5-server-shop--dynamic-pricing-citizen)
 6. [Player Orders (Citizen+)](#6-player-orders-citizen)
 7. [Auction House (Merchant+, Lobby Only)](#7-auction-house-merchant-lobby-only)
-8. [Item Insurance (Citizen+)](#8-item-insurance-citizen)
-9. [Land Claims & Daily Property Taxes](#9-land-claims--daily-property-taxes)
-10. [Vegas Casino (Lobby)](#10-vegas-casino-lobby)
-11. [MineChess (Lobby)](#11-minechess-lobby)
-12. [In-Game Calculator (CalcMod)](#12-in-game-calculator-calcmod)
-13. [Home, Teleporting, Voice Chat & Essential Commands](#13-home-teleporting-voice-chat--essential-commands)
-14. [Server Rules](#14-server-rules)
+8. [Player Chest Shops (Create: Merchant+ | Trade: Everyone)](#8-player-chest-shops-create-merchant--trade-everyone)
+9. [Item Insurance (Citizen+)](#9-item-insurance-citizen)
+10. [Land Claims & Daily Property Taxes](#10-land-claims--daily-property-taxes)
+11. [Vegas Casino (Lobby)](#11-vegas-casino-lobby)
+12. [MineChess (Lobby)](#12-minechess-lobby)
+13. [In-Game Calculator (CalcMod)](#13-in-game-calculator-calcmod)
+14. [Home, Teleporting, Voice Chat & Essential Commands](#14-home-teleporting-voice-chat--essential-commands)
+15. [Server Rules](#15-server-rules)
 
 ---
 
@@ -168,7 +169,37 @@ The Auction House is the best place to buy and sell unique items that the Server
 
 ---
 
-## 8. Item Insurance (Citizen+)
+## 8. Player Chest Shops (Create: Merchant+ | Trade: Everyone)
+
+*Trading available from: **Peasant** · Creating shops unlocked at: **Merchant** (`⛃10,000`)*
+
+Build your own physical shops inside your claims or rented market stalls — with **0% tax**!
+
+### Trading at a Player Shop (Everyone)
+- **Right-Click the `[Shop]` sign** — Buy the listed item from the chest.
+- **Left-Click the `[Shop]` sign** — Sell the listed item into the chest *(if the shop accepts sales)*.
+- **Shift + Right-Click the `[Shop]` sign** — Preview the exact item, enchantments, lore, price, and current stock.
+- **`/pshop info`** — Inspect the shop sign you're looking at.
+
+### Creating a Player Shop (Merchant+)
+1. Place any **single or double chest** inside your claim or rented market stall.
+2. Put at least one of the item you want to trade inside the chest (exact enchantments, names, and lore are matched automatically).
+3. Place a **wall sign** directly on the chest:
+   - **Line 1:** `[Shop]`
+   - **Line 2:** Quantity per trade (`1`–`64`; leave blank for `1`)
+   - **Line 3:** Price (`k`/`m` shorthand supported, e.g. `2.5k`):
+     - `50` or `B 50` — Players **buy** from your chest for `⛃50`
+     - `S 25` — Players **sell** to your chest for `⛃25`
+     - `B 50 : S 25` — Both **buy** (`⛃50`) and **sell** (`⛃25`) on one sign
+4. **Commands:** `/pshop` *(help)* · `/pshop info` · `/pshop list` *(view all your active shops)*.
+
+### Protection & Automation
+- **Claim & Rented Stall Friendly:** Untrusted customers can buy/sell by clicking the `[Shop]` sign while GriefDefender keeps the chest itself locked.
+- **Hopper Restock Safe:** Hoppers can **feed stock into** your shop chest, while hopper extraction (theft), explosions, pistons, and non-owner breaks are blocked.
+
+---
+
+## 9. Item Insurance (Citizen+)
 
 *Unlocked at: **Citizen** (`⛃250`)*
 
@@ -180,7 +211,7 @@ Protect your inventory from loss on death! Ideal before venturing into the End, 
 
 ---
 
-## 9. Land Claims & Daily Property Taxes
+## 10. Land Claims & Daily Property Taxes
 
 *Available from: **Peasant** (Starting Rank)*
 
@@ -233,7 +264,7 @@ Owning and keeping your land paid up unlocks real bonuses:
 
 ---
 
-## 10. Vegas Casino (Lobby)
+## 11. Vegas Casino (Lobby)
 
 *Available from: **Peasant** (Starting Rank) — Visit the Casino tables in the Lobby (`/warp lobby`)*
 
@@ -245,7 +276,7 @@ Owning and keeping your land paid up unlocks real bonuses:
 
 ---
 
-## 11. MineChess (Lobby)
+## 12. MineChess (Lobby)
 
 *Available from: **Peasant** (Starting Rank) — Play in the Lobby Chess Arena (`/warp lobby`)*
 
@@ -263,7 +294,7 @@ Challenge another player to full 3D Chess right inside Minecraft!
 
 ---
 
-## 12. In-Game Calculator (CalcMod)
+## 13. In-Game Calculator (CalcMod)
 
 *Available from: **Peasant** (Starting Rank)*
 
@@ -287,7 +318,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 
 ---
 
-## 13. Home, Teleporting, Voice Chat & Essential Commands
+## 14. Home, Teleporting, Voice Chat & Essential Commands
 
 ### Home & Teleporting
 | Command | Description |
@@ -330,7 +361,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 
 ---
 
-## 14. Server Rules
+## 15. Server Rules
 
 Run **`/rules`** in-game at any time to view the server rules:
 
