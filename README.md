@@ -77,6 +77,7 @@ Every player on Grand Land automatically has **every job active by default**, an
 | `/jobs stats` | Check your current job levels and XP progress |
 | `/jobs quests` | View and manage your daily job quests |
 | `/jobs info <job>` | View detailed payouts for a specific job |
+| `/jobs top <job>` / `/jobs gtop` | View individual job level leaderboards & global combined Jobs leaderboard |
 
 ---
 
