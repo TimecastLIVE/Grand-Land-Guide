@@ -328,7 +328,8 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/home` | Teleport to your saved home (click chat or repeat to confirm; fee scales by rank: **Peasant `⛃5`**, **Citizen `⛃20`**, **Merchant `⛃50`**, **Enchanter `⛃100`**, **Industrialist `⛃250`**, **Tycoon `⛃500`** — **15% off** if your home is inside your own paid-up claim!) |
 | `/homecost` | View the full `/home` rank fee ladder and your current cost |
 | `/removehome` | Delete your saved home (also `/delhome`) |
-| `/warp lobby` | Teleport to the server Lobby |
+| `/warp lobby` | Teleport to the server Lobby (free; `/back` returns once for free) |
+| `/warp market` | Teleport to the Player Market (free; `/back` returns once for free) |
 | `/spawn` | Teleport to spawn |
 | `/back` | Return to your previous location *(one-time use per teleport; not saved after `/spawn`)* |
 | `/tpa <player>` / `/tpahere <player>` | Send a teleport request (same rank fee as `/home`: **Peasant `⛃5`** → **Tycoon `⛃500`**; **the sender pays, only when the request is accepted** — declined/expired requests are free; refunded if the teleport doesn't happen; 60s window, 3s warmup) |
