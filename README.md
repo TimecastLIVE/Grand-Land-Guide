@@ -118,6 +118,7 @@ The Server Shop is a **Global Dynamic Market** designed to reward building farms
 | `/shop` | Open the main Server Shop GUI (Left-Click to buy, Right-Click to sell) |
 | `/sellgui` | Open a chest GUI — drop in items and close it to sell everything at once |
 | `/sellall` | Quickly sell all matching items in your inventory |
+| `/discovery` *(alias `/codex`)* | View your unlocked vs. locked **Endgame Shop Discovery** items — endgame/progression items (Nether Stars, Ancient Debris, Netherite, Shulker Shells, Elytra, Blaze/Breeze Rods, Heavy Core, Echo Shards, Heart of the Sea, Totems, etc.) must be obtained once in survival before buying more in `/shop` *(never blocks `/sellgui` or `/flea`!)* |
 
 ### Dynamic Pricing Mechanics
 - Prices dynamically float between **-50% and +50%** of their base value based on server-wide buying and selling.
