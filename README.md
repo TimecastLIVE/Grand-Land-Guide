@@ -309,6 +309,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/mail send <player> <message>` | Send mail to an offline player |
 | `/afk` | Toggle AFK status |
 | `/list` | View online players |
+| `/discord link` | Link your Minecraft & Discord accounts (DM the 4-digit code to **Grand Land Server** on Discord to automatically sync your rank role & unlock Discord `!help`; `/discord unlink` to unlink) |
 
 ### Inventory & Quality of Life
 | Feature / Command | Description |
