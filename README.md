@@ -304,6 +304,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 ### Social & Communication
 | Command | Description |
 | :--- | :--- |
+| `/party invite <player>` *(alias `/p`)* | Create/invite friends to a private party (up to 8 players): live direction & distance actionbar HUD (`/party hud`), exact coordinates (`/party coords`), private party chat (`/pc`), friendly-fire protection (`/party ff`), and fee-safe `/party summon` |
 | `/msg <player> <message>` | Send a private message |
 | `/r <message>` | Reply to the last private message |
 | `/mail send <player> <message>` | Send mail to an offline player |
