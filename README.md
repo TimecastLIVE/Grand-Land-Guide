@@ -28,7 +28,7 @@ Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-ga
 
 Every time you join Grand Land, the welcome message reminds you to use **`/info`** (or **`/help`** / **`/guide`**) to explore server features.
 
-- **`/ask <question>`** — Summons your personal **Grand Land Helper** parrot right in front of you (visible only to you!) to answer questions about ranks, shops, claims, taxes, jobs, and commands. Walk away (`>12` blocks), wait `60s`, or run **`/ask dismiss`** and it vanishes in a puff of smoke!
+- **`/ask <question>`** *(Verified / Discord-linked players)* — Summons your personal **Grand Land Helper** parrot right in front of you (visible only to you!) to answer Grand Land & Minecraft questions (`3` questions per session, `10m` cooldown). Walk away (`>12` blocks), wait `60s`, or run **`/ask dismiss`** and it vanishes in a puff of smoke! *(Requires linking your account via **`/discord link`** first.)*
 - **`/info`** (or **`/help`** / **`/guide`**) — Opens a clickable menu tailored to your current rank. Features you haven't unlocked yet stay hidden until you rank up, and newly unlocked features show a **`(New!)`** badge.
 - **`/info <topic>`** — Jump straight to a specific guide (e.g., `/info jobs`, `/info claims`, `/info shop`, `/info casino`, `/info chess`, `/info calc`).
 - **`/wiki`** — Displays a clickable link in chat to this online guide.
