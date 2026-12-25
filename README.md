@@ -186,12 +186,13 @@ Build your own physical shops inside your claims or rented market stalls — wit
 2. Put at least one of the item you want to trade inside the chest (exact enchantments, names, and lore are matched automatically).
 3. Place a **wall sign** directly on the chest:
    - **Line 1:** `[Shop]`
-   - **Line 2:** Quantity per trade (`1`–`64`; leave blank for `1`)
+   - **Line 2:** Quantity per trade (`1`–`64`; leave blank for `1`) — **or type `any` / `browse` for a Browse Shop!**
    - **Line 3:** Price (`k`/`m` shorthand supported, e.g. `2.5k`):
      - `50` or `B 50` — Players **buy** from your chest for `⛃50`
      - `S 25` — Players **sell** to your chest for `⛃25`
      - `B 50 : S 25` — Both **buy** (`⛃50`) and **sell** (`⛃25`) on one sign
-4. **Commands:** `/pshop` *(help)* · `/pshop info` · `/pshop list` *(view all your active shops)*.
+4. **Browse Shop Mode (`any` / `browse` on Line 2):** Fill a chest with a mix of different items (like Enchanted Books, armor trims, or tools) all at one flat price! Customers Right-Click the `[Browse Shop]` sign to open a safe Browse GUI and click the exact item they want to buy while your real chest stays locked.
+5. **Commands:** `/pshop` *(help)* · `/pshop info` · `/pshop list` · `/pshop price <price>` · `/pshop amount <1-64>` *(edit a looked-at shop without breaking the sign)*.
 
 ### Protection & Automation
 - **Claim & Rented Stall Friendly:** Untrusted customers can buy/sell by clicking the `[Shop]` sign while GriefDefender keeps the chest itself locked.
