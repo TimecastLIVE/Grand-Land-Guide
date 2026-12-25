@@ -349,6 +349,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 ### Inventory & Quality of Life
 | Feature / Command | Description |
 | :--- | :--- |
+| `/extract [enter\|zones\|theme\|status]` *(aliases `/raid`, `/miningworld`)* | **Extraction Mining World (PvPvE):** Enter via the Lobby Portal or `/extract enter`. High-risk, high-reward raids (`2x–3x` natural ore drops + rare bonus veins) with a `5m` lock-in timer, escape commands & Item Insurance disabled, randomly spawned Extraction Zones (hold `10s` to escape), and daily `03:00` world resets with rotating hostile themes (Ghasts, Ravagers, Wardens, Phantoms). |
 | `/pshop [info\|list]` *(aliases `/playershop`, `/chestshop`)* | **Player Chest Shops** (`0%` tax, Merchant+ creates, everyone can buy/sell). Put stock inside any single or double chest, place a wall sign on it with `[Shop]` on line 1, optional quantity on line 2 (`1`–`64`), and price on line 3 (`50`, `B 50`, `S 25`, or `B 50 : S 25`). Right-Click sign to buy, Left-Click to sell, Shift+Right-Click to preview. Works in claims & rented admin stalls! |
 | `/autorefill [on\|off\|status]` | Toggle automatic main-hand & off-hand stack refill (and broken tool replacement) from your inventory |
 | `/xpbottle <xp\|NL\|all\|check>` *(Enchanter+)* | Bottle exact amounts of XP into tradeable XP Bottles using 1 Empty Glass Bottle (0% loss; anyone can Right-Click to redeem, Shift+Right-Click to redeem a stack; sellable on `/ah`) |
