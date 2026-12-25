@@ -305,6 +305,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 ### Social & Communication
 | Command | Description |
 | :--- | :--- |
+| `/trade <message>` *(aliases `/tc`, `/tradechat`)* | Dedicated **Trade Chat** synced two-way with Discord `#trade-market` (`10s` cooldown; `/trade on\|off` to mute/unmute, `/trade chat` for sticky mode) |
 | `/party invite <player>` *(alias `/p`)* | Create/invite friends to a private party (up to 8 players): live direction & distance actionbar HUD (`/party hud`), exact coordinates (`/party coords`), private party chat (`/pc`), friendly-fire protection (`/party ff`), and fee-safe `/party summon` |
 | `/msg <player> <message>` | Send a private message |
 | `/r <message>` | Reply to the last private message |
