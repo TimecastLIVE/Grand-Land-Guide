@@ -45,8 +45,8 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 
 | # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
 | :-: | :--- | :---: | :---: | :---: | :--- |
-| 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, Player Orders (`/order`), Item Insurance (`/insurance`) |
+| 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Extraction Raids (`/extract`), Browse/Buy on Flea Market (`/flea`), Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, **Flea Market Selling** (`/flea sell`, 5% tax, unlimited permanent listings while you own land), Player Orders (`/order`), Item Insurance (`/insurance`) |
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/ah`), **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop`, **Auto-Sell Chests** (`/sellchest`, up to 2, `⛃50,000` each, sells daily at `23:55` at 85% shop value), **+10% Shop Sell bonus** |
