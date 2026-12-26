@@ -371,6 +371,22 @@ Every named raid gear piece spans **10 gear types** (Swords, Axes, Pickaxes, Bow
 | **LEGENDARY** | `40` | **Illegal combo + over-max** or **2× over-max** | — | `2%` | `19.5%` |
 | **✦ ULTIMATE** | `32` | **Exclusive mythic artifact names** — illegal combo + 2–3 over-max + Mending *(only a few players will ever own any given one!)* | — | — | **`2.5%`** |
 
+### Themed Raid Armor & Weapon Sets (`10` Public Sets)
+Collect all **4 armor pieces** of a set for its passive **4-Piece Armor Bonus**, and hold its **matching Weapon/Tool** for the upgraded bonus! Search missing pieces anytime with **`/flea search <Set Name>`** (e.g. `/flea search cinderborn` or `/flea search ultimate`).
+
+| Set Name | Rarity | Matching Weapon / Tool | 4-Piece Armor Bonus | + Weapon / Tool Bonus |
+| :--- | :---: | :--- | :--- | :--- |
+| **Bunker Breacher** | **RARE** | Diamond Axe (*Vault Ripper*) | Resistance I | + Haste I |
+| **Glacier Strider** | **RARE** | Diamond Sword (*Wraithblade*) | Water Breathing + Dolphin's Grace | + Speed I |
+| **Cinderborn** | **EPIC** | Netherite Sword (*Scorched Claymore*) | Fire Resistance | + Strength I |
+| **Shadowstalker** | **EPIC** | Bow (*Fogpiercer*) | Night Vision + Speed I | + Jump Boost I + Speed II |
+| **Deepstrata Delver** | **EPIC** | Netherite Pickaxe (*Mantle Bore*) | Haste I + Night Vision | + Haste II |
+| **Stormcaller** | **LEGENDARY** | Trident (*Skybolt Lance*) | Dolphin's Grace + Water Breathing + Speed I | + Strength I |
+| **Dreadnought** | **LEGENDARY** | Netherite Axe (*Ironhide Greataxe*) | Resistance I + Fire Resistance | + Strength I |
+| **Phantom Marksman** | **LEGENDARY** | Crossbow (*Phantom Volley*) | Speed II + Night Vision | + Jump Boost II + Resistance I |
+| **✦ Sovereign of Ash** | **✦ ULTIMATE** | Netherite Sword (*✦ Sovereign of Ash ✦*) | Fire Resistance + Resistance I + Speed I | + Strength I + Regeneration I |
+| **✦ Eclipse Warden** | **✦ ULTIMATE** | Crossbow (*✦ Phantom Eclipse ✦*) | Resistance I + Speed II + Night Vision | + Strength I + Haste II |
+
 ### Proximity Voice Chat
 - Grand Land runs **Simple Voice Chat** with **Voice Physics** (realistic directional audio & acoustics).
 - Installing the optional Simple Voice Chat client mod lets you speak and listen with nearby players in-game.
