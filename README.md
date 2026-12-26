@@ -11,7 +11,7 @@ Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-ga
 2. [Rank Progression & Unlocks](#2-rank-progression--unlocks)
 3. [Jobs](#3-jobs)
 4. [Money & Economy](#4-money--economy)
-5. [Server Shop & Dynamic Pricing (Citizen+)](#5-server-shop--dynamic-pricing-citizen)
+5. [Server Vendor & Dynamic Pricing (Citizen+)](#5-server-vendor--dynamic-pricing-citizen)
 6. [Player Orders (Citizen+)](#6-player-orders-citizen)
 7. [Auction House (Merchant+, Lobby Only)](#7-auction-house-merchant-lobby-only)
 8. [Player Chest Shops (Create: Merchant+ | Trade: Everyone)](#8-player-chest-shops-create-merchant--trade-everyone)
@@ -46,7 +46,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Extraction Raids (`/extract`), Browse/Buy on Flea Market (`/flea`), Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Shop (`/shop`), `/sellgui`, `/sellall`, core shop categories, **Flea Market Selling** (`/flea sell`, 5% tax, unlimited permanent listings while you own land), Player Orders (`/order`), Item Insurance (`/insurance`) |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sellgui`, `/sellall`, core vendor categories, **Flea Market Selling** (`/flea sell`, 5% tax, unlimited permanent listings while you own land), Player Orders (`/order`), Item Insurance (`/insurance`) |
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/shop`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/ah`), **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/shop`, **Auto-Sell Chests** (`/sellchest`, up to 2, `⛃50,000` each, sells daily at `23:55` at 85% shop value), **+10% Shop Sell bonus** |
@@ -98,7 +98,7 @@ Grand Land's currency is **`⛃`** (powered by CMI Economy).
 
 ### Ways to Make Money
 1. **Jobs** *(Peasant+)* — Steady income from everyday gameplay and daily quests.
-2. **Server Shop** *(Citizen+)* — Sell farmed, mined, or crafted goods in the Global Dynamic Market.
+2. **Server Vendor** *(Citizen+)* — Sell farmed, mined, or crafted goods to the Global Dynamic Server Vendor (`/vendor` / `/shop`).
 3. **Player Orders** *(Citizen+)* — Fulfill other players' buy orders (often higher than shop prices).
 4. **Auction House & Player Chest Shops** *(Merchant+)* — Sell enchanted gear, collectibles, and bundles on the Lobby Auction House (`/ah`), or set up physical **Player Chest Shops** (`/pshop`, 0% tax) in your claims or rented market stalls.
 5. **Casino & Chess** *(Lobby)* — Win Chess matches (`⛃100` win / `⛃50` tie) or test your luck at the Vegas Casino.
@@ -106,16 +106,16 @@ Grand Land's currency is **`⛃`** (powered by CMI Economy).
 
 ---
 
-## 5. Server Shop & Dynamic Pricing (Citizen+)
+## 5. Server Vendor & Dynamic Pricing (Citizen+)
 
 *Unlocked at: **Citizen** (`⛃250`)*
 
-The Server Shop is a **Global Dynamic Market** designed to reward building farms, factories, and trading with other players.
+The Server Vendor (`/vendor`, alias `/shop`) is a **Global Dynamic Market** designed to reward building farms, factories, and trading with other players.
 
-### Shop Commands
+### Vendor Commands
 | Command | Description |
 | :--- | :--- |
-| `/shop` | Open the main Server Shop GUI (Left-Click to buy, Right-Click to sell) |
+| `/vendor` *(alias `/shop`)* | Open the main Server Vendor GUI (Left-Click to buy, Right-Click to sell) |
 | `/sellgui` | Open a chest GUI — drop in items and close it to sell everything at once |
 | `/sellall` | Quickly sell all matching items in your inventory |
 | `/discovery` *(alias `/codex`)* | View your earned vs. locked **Endgame Shop Discovery** items — endgame/progression items (Nether Stars, Ancient Debris, Netherite, Shulker Shells, Elytra, Blaze/Breeze Rods, Heavy Core, Echo Shards, Heart of the Sea, Totems, etc.) must be **earned yourself** in survival (mined, crafted, smelted, boss/mob kill, or natural loot chest) before buying more in `/shop` *(friend drops, player chests & `/flea` purchases don't unlock `/shop`, and `/sellgui` / `/flea` are never blocked!)* |
