@@ -46,7 +46,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Extraction Raids (`/extract`), Browse/Buy on Flea Market (`/flea`), Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sell`, `/sellall`, core vendor categories, **Flea Market Selling** (`/flea sell`, 5% tax, unlimited permanent listings while you own land), Player Orders (`/order`), Item Insurance (`/insurance`) |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sell`, core vendor categories, **Flea Market Selling** (`/flea sell`, 5% tax, unlimited permanent listings while you own land), Player Orders (`/order`), Item Insurance (`/insurance`) |
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/vendor`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/ah`), **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/vendor`, **Auto-Sell Chests** (`/sellchest`, up to 2, `⛃50,000` each, sells daily at `23:55` at 85% shop value), **+10% Shop Sell bonus** |
@@ -117,7 +117,6 @@ The Server Vendor (`/vendor`, alias `/shop`) is a **Global Dynamic Market** desi
 | :--- | :--- |
 | `/vendor` *(alias `/shop`)* | Open the main Server Vendor GUI (Left-Click to buy, Right-Click to sell) |
 | `/sell` | Open a chest GUI — drop in items and close it to sell everything at once |
-| `/sellall` | Quickly sell all matching items in your inventory |
 | `/discovery` *(alias `/codex`)* | View your earned vs. locked **Endgame Shop Discovery** items — endgame/progression items (Nether Stars, Ancient Debris, Netherite, Shulker Shells, Elytra, Blaze/Breeze Rods, Heavy Core, Echo Shards, Heart of the Sea, Totems, etc.) must be **earned yourself** in survival (mined, crafted, smelted, boss/mob kill, or natural loot chest) before buying more in `/vendor` *(friend drops, player chests & `/flea` purchases don't unlock `/vendor`, and `/sell` / `/flea` are never blocked!)* |
 
 ### Dynamic Pricing Mechanics
