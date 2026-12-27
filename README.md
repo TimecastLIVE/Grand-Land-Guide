@@ -3,6 +3,8 @@
 Welcome to **Grand Land**, a survival economy Minecraft server!  
 Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-game for interactive, rank-aware help.
 
+> **Dedicated Hardware & 25-Player Cap:** Grand Land is self-hosted on a dedicated PC built specifically for this server (**Intel Core i7-4790K @ 4.4 GHz · 16 GB RAM · SSD**). We cap the server at **25 players** so gameplay stays smooth at 20 TPS — and if the community grows and gets enough traffic, we're happy to upgrade the hardware!
+
 ---
 
 ## Table of Contents
