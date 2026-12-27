@@ -4,7 +4,7 @@ Welcome to **Grand Land**, a survival economy Minecraft server!
 Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-game for interactive, rank-aware help.
 
 > **Dedicated Hardware & 25-Player Cap:** Grand Land is self-hosted on a dedicated PC built specifically for this server (**Intel Core i7-4790K @ 4.4 GHz · 16 GB RAM · SSD**). We cap the server at **25 players** so gameplay stays smooth at 20 TPS — and if the community grows and gets enough traffic, we're happy to upgrade the hardware!  
-> **Support Grand Land:** Donations are 100% optional and help cover running costs like electricity — and could potentially help fund future hardware upgrades if the server grows large enough to need them: <https://ko-fi.com/timecastlive> *(or run `/donate` in-game)*
+> **Support Grand Land:** Donations are 100% optional and help cover server upkeep (power, maintenance & replacement parts) — and potentially future hardware upgrades if the server grows: <https://ko-fi.com/timecastlive> *(or run `/donate` in-game)*
 
 ---
 
@@ -36,7 +36,7 @@ Every time you join Grand Land, the welcome message reminds you to use **`/info`
 - **`/info`** (or **`/help`** / **`/guide`**) — Opens a clickable menu tailored to your current rank. Features you haven't unlocked yet stay hidden until you rank up, and newly unlocked features show a **`(New!)`** badge.
 - **`/info <topic>`** — Jump straight to a specific guide (e.g., `/info jobs`, `/info claims`, `/info shop`, `/info casino`, `/info chess`, `/info calc`).
 - **`/wiki`** — Displays a clickable link in chat to this online guide.
-- **`/donate`** — Displays a clickable link to support Grand Land on Ko-fi (100% optional — helps cover electricity & running costs, and potentially future hardware upgrades if the server grows!).
+- **`/donate`** — Displays a clickable link to support Grand Land on Ko-fi (100% optional — helps cover server upkeep, maintenance & potentially future hardware upgrades if the server grows!).
 - **`/motd`** — Re-displays the join welcome message at any time.
 - **`/warp lobby`** — Teleports you to the Lobby (home to the Auction House, Casino, and Chess Arena).
 
