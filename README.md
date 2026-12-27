@@ -236,9 +236,9 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 | :--- | :--- |
 | Minimum basic claim size | `5 × 5` blocks |
 | Maximum basic claim size | `128 × 128` blocks (16,384 blocks) |
-| Initial claim blocks | `120` blocks |
-| Accrued claim blocks | `120` blocks/hour (up to `16,384` max accrued) |
-| Block purchase / refund price | **`⛃0.75`** per block (100% refunded on abandon) |
+| Peasant claim cap | **`1,024` blocks** (`32 × 32`) — lifted automatically at Citizen+ |
+| Block purchase price | **`⛃0.75`** per block (paid directly from your balance in economy mode) |
+| Abandon refund | **`90%` (`⛃0.675`/block, `10%` fee)** for Citizen+ · **`100%` (`0%` fee)** for Peasants |
 
 ### Claim Management Commands
 | Command | Description |
@@ -251,13 +251,14 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 | `/trust <player> accessor` | Allow a player to use doors, buttons, levers, and beds |
 | `/untrust <player>` | Remove a player's trust in your claim |
 | `/cf` | Customize claim protection flags while standing in your claim |
-| `/abandonclaim` | Delete the claim you are standing in and refund `⛃0.75/block` |
+| `/abandonclaim` | Delete the claim you are standing in (`90%` / `⛃0.675`/block refund for Citizen+; `100%` refund for Peasants) |
 
 ### Daily Property Taxes
 - **Collection Schedule:** Deducted automatically every day at **midnight (`00:00` server time)** directly from your personal balance (whether you are online or offline).
 - **Standard Tax Rate (Peasant – Industrialist):** **`⛃0.10`** per claim block per day.
 - **Tycoon Tax Rate:** **`⛃0.30`** per claim block per day.
 - **Unpaid Taxes:** If your balance cannot cover taxes, your claim enters delinquency. After **7 days** unpaid, the claim is **frozen**; after **7 additional days** frozen, the claim is **deleted**.
+- **Rank Tax Pacing:** Claim size controls how fast you earn lifetime tax credit toward higher ranks (check **`/rankinfo`** anytime for your live ETA). For example, toward **Merchant (`⛃1,000`)**: `120` blocks (`⛃12/day`) ≈ **83 days**, `1,000` blocks (`⛃100/day`) ≈ **10 days**, `2,500` blocks (`⛃250/day`) ≈ **4 days**.
 - **No Inactivity Expiration:** Claims never expire just from being offline — as long as your property taxes are paid, your land stays protected.
 
 ### Landowner Perks & Leaderboard
