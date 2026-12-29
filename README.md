@@ -49,7 +49,7 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | # | Rank | Cost | Lifetime Taxes Paid | `/home` Fee | New Unlocks & Changes |
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Browse/Buy on Flea Market (`/flea`), Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
-| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sell`, core vendor categories, **Flea Market Selling** (`/flea sell`, `/flea sellset`, 5% tax, unlimited permanent listings while you own land), **Extraction Mining World** (`/extract`), Player Orders (`/order`), Item Insurance (`/insurance`) |
+| 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sell`, **Portable Crafting Table** (`/craft`, `⛃10`/use), core vendor categories, **Flea Market Selling** (`/flea sell`, `/flea sellset`, 5% tax, unlimited permanent listings while you own land), **Extraction Mining World** (`/extract`), Player Orders (`/order`), Item Insurance (`/insurance`) |
 | 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
 | 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/vendor`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/flea` & `/pshop`), **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/vendor`, **Auto-Sell Chests** (`/sellchest`, up to 2, `⛃50,000` each, sells daily at `23:55` at 85% shop value), **+10% Shop Sell bonus** |
@@ -349,6 +349,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/autorefill [on\|off\|status]` | Toggle automatic main-hand & off-hand stack refill (and broken tool replacement) from your inventory |
 | `/xpbottle <xp\|NL\|all\|check>` *(Enchanter+)* | Bottle exact amounts of XP into tradeable XP Bottles using 1 Empty Glass Bottle (0% loss; anyone can Right-Click to redeem, Shift+Right-Click to redeem a stack; sellable on `/flea` & `/pshop`) |
 | `/sellchest [buy\|status\|list]` *(Industrialist+)* | Buy & manage hopper-friendly **Auto-Sell Chests** (`⛃50,000` each; up to 2 for Industrialist, 4 for Tycoon; sells daily at `23:55` right before midnight taxes at 85% of current shop value; unsellable items stay safe) |
+| `/craft` *(alias `/workbench`, Citizen+)* | Open a portable Crafting Table from anywhere (`⛃10` per use; disabled in Extraction raids) |
 | `/echest` *(Tycoon)* | Open your Ender Chest from anywhere (`⛃100` per use; aliases `/enderchest`, `/ender`) |
 | **ChestSort** | Double-click an empty slot inside a chest, barrel, shulker box, or inventory to sort items |
 | **2× Longer Daytime** | The main survival world (`world`) has **20-minute daytime** (normal sunset/sunrise & night; Extraction Mining World unaffected) |
