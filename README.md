@@ -398,6 +398,10 @@ Collect all **4 armor pieces** of a set for its passive **4-Piece Armor Bonus**,
 | **✦ Sovereign of Ash** | **✦ ULTIMATE** | Netherite Sword (*✦ Sovereign of Ash ✦*) | Fire Resistance + Resistance I + Speed I | + Strength I + Regeneration I |
 | **✦ Eclipse Warden** | **✦ ULTIMATE** | Crossbow (*✦ Phantom Eclipse ✦*) | Resistance I + Speed II + Night Vision | + Strength I + Haste II |
 
+### Farms & Redstone (Multiplayer Chunk Boundaries)
+- **Kelp Farms & Multi-Chunk Redstone:** Giant kelp farms that span multiple chunks **do not work reliably** on multiplayer servers — chunks can load/unload unevenly across borders, breaking flying machines, pistons, and kelp/water growth mechanics.
+- Always build **kelp farms** (and any flying-machine, piston, or redstone clock farms) **fully contained inside a single chunk** (`16×16`; press **`F3 + G`** on Java Edition to show chunk borders).
+
 ### Proximity Voice Chat
 - Grand Land runs **Simple Voice Chat** with **Voice Physics** (realistic directional audio & acoustics).
 - Installing the optional Simple Voice Chat client mod lets you speak and listen with nearby players in-game.
