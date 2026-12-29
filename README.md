@@ -145,7 +145,8 @@ The Server Vendor (`/vendor`, alias `/shop`) is a **Global Dynamic Market** desi
 
 Player Orders let you post buy requests for items you need — or fulfill other players' orders for instant cash.
 
-- **Command:** `/order`
+- **Commands:** `/orders` (browse & deliver), `/order` (manage & create), `/orders sell [all]` (instant-sell to best open orders), `/orders price` (check suggested price for held item)
+- **Smart Auto-Pricing:** New buy orders automatically default to **+10% above live `/vendor` sell price** with quick **`+5%` / `+10%` / `+25%` / `Outbid Best`** raise buttons and live `/flea` price warnings!
 - **Active Limit:** Up to **50** simultaneous active orders per player.
 - **Order Tax:** **0%** — sellers receive 100% of the listed payout.
 - **Expiry:** Unfilled orders expire after **30 days** and automatically refund the remaining funds.
