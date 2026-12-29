@@ -1,7 +1,7 @@
 # Grand Land — Official Player Guide
 
 Welcome to **Grand Land**, a survival economy Minecraft server!  
-Use this guide anytime — or run **`/info`**, **`/help`**, or **`/wiki`** in-game for interactive, rank-aware help.
+Use the live **Grand Land Exchange** website anytime at **<https://www.grandland.net>** (live market charts, Player Market, World Map, Extraction Codex, Calculators, searchable Player Guide, and **My Dashboard** via one-click Discord login) — or run **`/info`**, **`/help`**, or **`/wiki`** in-game for interactive, rank-aware help.
 
 > **Dedicated Hardware & 25-Player Cap:** Grand Land is self-hosted on a dedicated PC built specifically for this server (**Intel Core i7-4790K @ 4.4 GHz · 16 GB RAM · SSD**). We cap the server at **25 players** so gameplay stays smooth at 20 TPS — and if the community grows and gets enough traffic, we're happy to upgrade the hardware!  
 > **Support Grand Land:** Donations are 100% optional and help cover server upkeep (power, maintenance & replacement parts) — and potentially future hardware upgrades if the server grows: <https://ko-fi.com/timecastlive> *(or run `/donate` in-game)*
@@ -35,7 +35,7 @@ Every time you join Grand Land, the welcome message reminds you to use **`/info`
 - **`/ask <question>`** *(Verified / Discord-linked players)* — Summons your personal **Grand Land Helper** parrot right in front of you (visible only to you!) to answer Grand Land & Minecraft questions (`3` questions per session, `10m` cooldown). Walk away (`>12` blocks), wait `60s`, or run **`/ask dismiss`** and it vanishes in a puff of smoke! *(Requires linking your account via **`/discord link`** first.)*
 - **`/info`** (or **`/help`** / **`/guide`**) — Opens a clickable menu tailored to your current rank. Features you haven't unlocked yet stay hidden until you rank up, and newly unlocked features show a **`(New!)`** badge.
 - **`/info <topic>`** — Jump straight to a specific guide (e.g., `/info jobs`, `/info claims`, `/info shop`, `/info casino`, `/info chess`, `/info calc`).
-- **`/wiki`** — Displays a clickable link in chat to this online guide.
+- **`/wiki`** — Displays a clickable link in chat to **<https://www.grandland.net>** (full searchable guide + live economy terminal).
 - **`/donate`** — Displays a clickable link to support Grand Land on Ko-fi (100% optional — helps cover server upkeep, maintenance & potentially future hardware upgrades if the server grows!).
 - **`/motd`** — Re-displays the join welcome message at any time.
 - **`/warp lobby`** — Teleports you to the Lobby (home to the Auction House, Casino, and Chess Arena).
@@ -146,7 +146,9 @@ The Server Vendor (`/vendor`, alias `/shop`) is a **Global Dynamic Market** desi
 Player Orders let you post buy requests for items you need — or fulfill other players' orders for instant cash.
 
 - **Commands:** `/orders` (browse & deliver), `/order` (manage & create), `/orders sell [all]` (instant-sell to best open orders), `/orders price` (check suggested price for held item)
-- **Smart Auto-Pricing:** New buy orders automatically default to **+25% above live `/vendor` sell price** with quick **`+5%` / `+10%` / `+25%` / `Outbid Best`** raise buttons and live `/flea` price warnings!
+- **Smart Auto-Pricing:** New buy orders automatically default to **+25% above live `/vendor` sell price** with quick **`+5%` / `+10%` / `+25%` / `Outbid Best`** raise buttons, up/down click sounds, 2-step confirmation, and live `/flea` + `/vendor` price comparisons!
+- **3-Way Cheapest-Market Jumps:** `/vendor`, `/flea`, and `/orders` link to each other with one-click **"Buy Cheaper"** jumps whenever another market has a lower price.
+- **Sell Protection:** Closing `/sellgui` or running `/sellhand` automatically holds back items when an active Buy Order pays more (after the `5%` seller tax) and pops up a one-click **`Sell to Buy Orders Now!`** option!
 - **Active Limit:** Up to **50** simultaneous active orders per player.
 - **Order Tax:** **5% seller tax** (matching `/flea`; physical **Player Chest Shops (`/pshop`)** stay **0% tax**!).
 - **Expiry:** Unfilled orders expire after **30 days** and automatically refund the remaining funds.
