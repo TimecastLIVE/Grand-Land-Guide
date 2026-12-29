@@ -332,6 +332,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/msg <player> <message>` | Send a private message |
 | `/r <message>` | Reply to the last private message |
 | `/mail send <player> <message>` | Send mail to an offline player |
+| `/me <action>` | Send an action/emote message in chat |
 | `/afk` | Toggle AFK status |
 | `/list` | View online players |
 | `/link` *(aliases `/linkaccount`, `/weblink`)* | **1-Click Discord & Website Linking:** Click the link in chat to connect your Minecraft account to both Discord and **grandland.net** in one step (syncs Discord rank roles, unlocks `#game-chat` / `#trade-market`, website `My Dashboard`, `Activity Reports`, `Live Chat`, & `/ask` parrot!). |
