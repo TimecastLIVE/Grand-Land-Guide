@@ -16,15 +16,14 @@ Use the live **Grand Land Exchange** website anytime at **<https://www.grandland
 4. [Money & Economy](#4-money--economy)
 5. [Server Vendor & Dynamic Pricing (Citizen+)](#5-server-vendor--dynamic-pricing-citizen)
 6. [Player Orders (Citizen+)](#6-player-orders-citizen)
-7. [Auction House (Merchant+, Lobby Only)](#7-auction-house-merchant-lobby-only)
-8. [Player Chest Shops (Create: Merchant+ | Trade: Everyone)](#8-player-chest-shops-create-merchant--trade-everyone)
-9. [Item Insurance (Citizen+)](#9-item-insurance-citizen)
-10. [Land Claims & Daily Property Taxes](#10-land-claims--daily-property-taxes)
-11. [Vegas Casino (Lobby)](#11-vegas-casino-lobby)
-12. [MineChess (Lobby)](#12-minechess-lobby)
-13. [In-Game Calculator (CalcMod)](#13-in-game-calculator-calcmod)
-14. [Home, Teleporting, Voice Chat & Essential Commands](#14-home-teleporting-voice-chat--essential-commands)
-15. [Server Rules](#15-server-rules)
+7. [Player Chest Shops (Create: Merchant+ | Trade: Everyone)](#7-player-chest-shops-create-merchant--trade-everyone)
+8. [Item Insurance (Citizen+)](#8-item-insurance-citizen)
+9. [Land Claims & Daily Property Taxes](#9-land-claims--daily-property-taxes)
+10. [Vegas Casino (Lobby)](#10-vegas-casino-lobby)
+11. [MineChess (Lobby)](#11-minechess-lobby)
+12. [In-Game Calculator (CalcMod)](#12-in-game-calculator-calcmod)
+13. [Home, Teleporting, Voice Chat & Essential Commands](#13-home-teleporting-voice-chat--essential-commands)
+14. [Server Rules](#14-server-rules)
 
 ---
 
@@ -38,7 +37,7 @@ Every time you join Grand Land, the welcome message reminds you to use **`/info`
 - **`/wiki`** — Displays a clickable link in chat to **<https://www.grandland.net>** (full searchable guide + live economy terminal).
 - **`/donate`** — Displays a clickable link to support Grand Land on Ko-fi (100% optional — helps cover server upkeep, maintenance & potentially future hardware upgrades if the server grows!).
 - **`/motd`** — Re-displays the join welcome message at any time.
-- **`/warp lobby`** — Teleports you to the Lobby (home to the Auction House, Casino, and Chess Arena).
+- **`/warp lobby`** — Teleports you to the Lobby (home to the Casino, Chess Arena, and Extraction Raid Portal).
 
 ---
 
@@ -51,8 +50,8 @@ When you have enough money, auto-rankup will prompt you to confirm — or run **
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | 1 | **Peasant** | Free *(Start)* | — | **`⛃5`** | Jobs, Land Claims, Browse/Buy on Flea Market (`/flea`), Vegas Casino, MineChess, Calculator (`/calc`), Home (`/sethome`, `/home`), Voice Chat, Essentials |
 | 2 | **Citizen** | **⛃250** | — | **`⛃20`** | Server Vendor (`/vendor` / `/shop`), `/sell`, core vendor categories, **Flea Market Selling** (`/flea sell`, `/flea sellset`, 5% tax, unlimited permanent listings while you own land), **Extraction Mining World** (`/extract`), Player Orders (`/order`), Item Insurance (`/insurance`) |
-| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | Lobby Auction House (`/ah`, `/ah sell`, `/ah selling`), **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
-| 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/vendor`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/flea` & `/ah`), **+7.5% Shop Sell bonus** |
+| 3 | **Merchant** | **⛃10,000** | **`⛃1,000`** | **`⛃50`** | **Player Chest Shops** (`/pshop`, place `[Shop]` wall signs on single/double chests, 0% tax, works in claims & rented stalls), **+5% Shop Sell bonus**, **+10% Jobs cash & +20% Jobs XP** across all jobs |
+| 4 | **Enchanter** | **⛃15,000** | **`⛃3,000`** | **`⛃100`** | **Magic, Enchanting & Potions** categories unlocked in `/vendor`, **XP Bottling** (`/xpbottle`, exact 1:1 XP bottles using Empty Glass Bottles, tradeable on `/flea` & `/pshop`), **+7.5% Shop Sell bonus** |
 | 5 | **Industrialist** | **⛃100,000** | **`⛃15,000`** | **`⛃250`** | **Redstone & Automation** category unlocked in `/vendor`, **Auto-Sell Chests** (`/sellchest`, up to 2, `⛃50,000` each, sells daily at `23:55` at 85% shop value), **+10% Shop Sell bonus** |
 | 6 | **Tycoon** | **⛃1,000,000** | **`⛃75,000`** | **`⛃500`** | Top prestige rank (`[Tycoon]`), **+15% Shop Sell bonus**, **Remote Ender Chest** (`/echest`, `⛃100`/use), **up to 4 Auto-Sell Chests**, **Personal Boombox** (`/boombox`, 1 per player + Pocket Boombox; anyone can use unlocked boomboxes). Property tax rate increases from `⛃0.10` to **`⛃0.30` per claim block/day**. |
 
@@ -106,7 +105,7 @@ Grand Land's currency is **`⛃`** (powered by CMI Economy).
 3. **Player Orders** *(Citizen+)* — Fulfill other players' buy orders (often higher than shop prices).
 4. **Flea Market** *(Citizen+ with claim)* — Sell gear, bulk items, atomic sets & tax-free `✔ Found in Raid` loot on `/flea`.
 5. **Extraction Raids** *(Citizen+)* — High-risk PvPvE mining raids (`/extract`) with `2.2x–3x` ores, Loot Caches, Locked Vaults & Scav Runs.
-6. **Auction House & Player Chest Shops** *(Merchant+)* — Sell enchanted gear, collectibles, and bundles on the Lobby Auction House (`/ah`), or set up physical **Player Chest Shops** (`/pshop`, 0% tax) in your claims or rented market stalls.
+6. **Player Chest Shops** *(Merchant+)* — Set up physical **Player Chest Shops** (`/pshop`, 0% tax) in your claims or rented market stalls to buy and sell 24/7.
 7. **Casino & Chess** *(Lobby)* — Win Chess matches (`⛃100` win / `⛃50` tie) or test your luck at the Vegas Casino.
 8. **Player Services & Trade** — Build mega-farms, sell custom builds, or take odd jobs from other players.
 
@@ -156,29 +155,7 @@ Player Orders let you post buy requests for items you need — or fulfill other 
 
 ---
 
-## 7. Auction House (Merchant+, Lobby Only)
-
-*Unlocked at: **Merchant** (`⛃10,000`) — Accessible in the **Lobby** (`/warp lobby`)*
-
-The Auction House is the best place to buy and sell unique items that the Server Shop doesn't cover well: enchanted tools/armor, rare armor trims, written books, shulker bundles, and collectibles.
-
-### Auction House Commands (in Lobby)
-| Command | Description |
-| :--- | :--- |
-| `/ah` | Browse, purchase, and retrieve expired/purchased items in the Auction House GUI |
-| `/ah sell <price> [amount]` | List the item in your hand (supports `K`/`M` shorthand, e.g. `/ah sell 5k`) |
-| `/ah sell` | Open the interactive Sell GUI |
-| `/ah selling` | View and manage your active listings |
-| `/ah claim` | Claim pending auction earnings |
-
-### Limits & Timers
-- **Maximum Active Listings:** Up to **100** items at once.
-- **Listing Duration:** **2 days** (48 hours).
-- **Expired / Purchased Storage:** Held for **7 days** before permanent deletion — be sure to retrieve your items!
-
----
-
-## 8. Player Chest Shops (Create: Merchant+ | Trade: Everyone)
+## 7. Player Chest Shops (Create: Merchant+ | Trade: Everyone)
 
 *Trading available from: **Peasant** · Creating shops unlocked at: **Merchant** (`⛃10,000`)*
 
@@ -209,7 +186,7 @@ Build your own physical shops inside your claims or rented market stalls — wit
 
 ---
 
-## 9. Item Insurance (Citizen+)
+## 8. Item Insurance (Citizen+)
 
 *Unlocked at: **Citizen** (`⛃250`)*
 
@@ -222,7 +199,7 @@ Protect your inventory from loss on death! Ideal before venturing into the End, 
 
 ---
 
-## 10. Land Claims & Daily Property Taxes
+## 9. Land Claims & Daily Property Taxes
 
 *Available from: **Peasant** (Starting Rank)*
 
@@ -276,7 +253,7 @@ Owning and keeping your land paid up unlocks real bonuses:
 
 ---
 
-## 11. Vegas Casino (Lobby)
+## 10. Vegas Casino (Lobby)
 
 *Available from: **Peasant** (Starting Rank) — Visit the Casino tables in the Lobby (`/warp lobby`)*
 
@@ -288,7 +265,7 @@ Owning and keeping your land paid up unlocks real bonuses:
 
 ---
 
-## 12. MineChess (Lobby)
+## 11. MineChess (Lobby)
 
 *Available from: **Peasant** (Starting Rank) — Play in the Lobby Chess Arena (`/warp lobby`)*
 
@@ -306,7 +283,7 @@ Challenge another player to full 3D Chess right inside Minecraft!
 
 ---
 
-## 13. In-Game Calculator (CalcMod)
+## 12. In-Game Calculator (CalcMod)
 
 *Available from: **Peasant** (Starting Rank)*
 
@@ -330,7 +307,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 
 ---
 
-## 14. Home, Teleporting, Voice Chat & Essential Commands
+## 13. Home, Teleporting, Voice Chat & Essential Commands
 
 ### Home & Teleporting
 | Command | Description |
@@ -367,7 +344,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/pshop [info\|list]` *(aliases `/playershop`, `/chestshop`)* | **Player Chest Shops** (`0%` tax, Merchant+ creates, everyone can buy/sell). Put stock inside any single or double chest, place a wall sign on it with `[Shop]` on line 1, optional quantity on line 2 (`1`–`64`), and price on line 3 (`50`, `B 50`, `S 25`, or `B 50 : S 25`). Right-Click sign to buy, Left-Click to sell, Shift+Right-Click to preview. Works in claims & rented admin stalls! |
 | `/reports` *(aliases `/myreports`, `/salesreport`)* | View your **"While You Were Away"** offline sales, Player Shop, Buy Order, Auto-Sell Chest, and Property Tax summary — plus a clickable link to your full interactive **Reports** section on **<https://www.grandland.net/?tab=reports>**! |
 | `/autorefill [on\|off\|status]` | Toggle automatic main-hand & off-hand stack refill (and broken tool replacement) from your inventory |
-| `/xpbottle <xp\|NL\|all\|check>` *(Enchanter+)* | Bottle exact amounts of XP into tradeable XP Bottles using 1 Empty Glass Bottle (0% loss; anyone can Right-Click to redeem, Shift+Right-Click to redeem a stack; sellable on `/flea` & `/ah`) |
+| `/xpbottle <xp\|NL\|all\|check>` *(Enchanter+)* | Bottle exact amounts of XP into tradeable XP Bottles using 1 Empty Glass Bottle (0% loss; anyone can Right-Click to redeem, Shift+Right-Click to redeem a stack; sellable on `/flea` & `/pshop`) |
 | `/sellchest [buy\|status\|list]` *(Industrialist+)* | Buy & manage hopper-friendly **Auto-Sell Chests** (`⛃50,000` each; up to 2 for Industrialist, 4 for Tycoon; sells daily at `23:55` right before midnight taxes at 85% of current shop value; unsellable items stay safe) |
 | `/echest` *(Tycoon)* | Open your Ender Chest from anywhere (`⛃100` per use; aliases `/enderchest`, `/ender`) |
 | **ChestSort** | Double-click an empty slot inside a chest, barrel, shulker box, or inventory to sort items |
@@ -412,7 +389,7 @@ Collect all **4 armor pieces** of a set for its passive **4-Piece Armor Bonus**,
 
 ---
 
-## 15. Server Rules
+## 14. Server Rules
 
 Run **`/rules`** in-game at any time to view the server rules:
 
