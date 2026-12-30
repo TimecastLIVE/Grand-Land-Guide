@@ -221,8 +221,8 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 | Minimum basic claim size | `5 × 5` blocks |
 | Maximum basic claim size | `128 × 128` blocks (16,384 blocks) |
 | Peasant claim cap | **`1,024` blocks** (`32 × 32`) — lifted automatically at Citizen+ |
-| Block purchase price | **`⛃0.75`** per block (paid directly from your balance in economy mode) |
-| Abandon refund | **`90%` (`⛃0.675`/block, `10%` fee)** for Citizen+ · **`100%` (`0%` fee)** for Peasants |
+| Block purchase price | Starts at **`⛃0.75`/block** and **doubles every `10,000` blocks owned** (`⛃0.80` at 1k, `⛃1.50` at 10k, `⛃4.24` at 25k, `⛃24.00` at 50k) — priced smoothly across the exact block range so claim size can't be gamed |
+| Abandon refund | **`90%`** of scaled curve value (`10%` fee) for Citizen+ · **`100%`** (`0%` fee) for Peasants |
 
 ### Claim Management Commands
 | Command | Description |
