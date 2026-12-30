@@ -361,7 +361,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 Every day at **`03:00` server time**, the active Extraction world regenerates with a **brand-new seed** and rotates to a new hostile theme:
 - **Map Border:** `2000 × 2000` blocks (`1,000m` radius around sector center).
 - **`4` Extraction Zones:** Placed along the outer rim (`550–880m` from center, `≥650m` apart). Players drop `≥450m` away and receive **`2` opposite-side** assigned extracts (`10s` channel to escape).
-- **`30` Loot Caches (Barrels):** Placed **`≥300m` away from Extraction Zones** so you must push deeper into the raid. Marked by **7-block flare columns** visible up to **`80` blocks** away.
+- **`30` Loot Caches (Barrels):** Placed **`≥300m` away from Extraction Zones** so you must push deeper into the raid. Marked by **7-block flare columns** visible up to **`80` blocks** away. Opened barrels clear & despawn after **`5` minutes**, and missing caches **auto-replenish every `30` minutes** at fresh random spots (`≥150m` from raiders) so there are never more than **`30`** active at once.
 - **`6` Locked Raid Vaults:** **`2` Armory**, **`2` Vault**, and **`2` Marked Rooms** per reset. Marked by **10-block flare columns** visible up to **`72` blocks** away. Multi-use **Extraction Keys** drop from Loot Caches (`20%`), raid mobs (`6%`), and bosses (`25%`), and trade on `/flea`.
 
 ### Rotating Daily Raid Themes (`5` Sectors)
