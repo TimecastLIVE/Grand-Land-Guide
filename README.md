@@ -357,6 +357,23 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | **2× Longer Daytime** | The main survival world (`world`) has **20-minute daytime** (normal sunset/sunrise & night; Extraction Mining World unaffected) |
 | **Leather Crafting Recipe** | Craft **`9 Rotten Flesh → 1 Leather`** in any `3×3` crafting table (auto-discovered in your recipe book on join) |
 
+### How Extraction Raid Sectors Generate
+Every day at **`03:00` server time**, the active Extraction world regenerates with a **brand-new seed** and rotates to a new hostile theme:
+- **Map Border:** `2000 × 2000` blocks (`1,000m` radius around sector center).
+- **`4` Extraction Zones:** Placed along the outer rim (`550–880m` from center, `≥650m` apart). Players drop `≥450m` away and receive **`2` opposite-side** assigned extracts (`10s` channel to escape).
+- **`30` Loot Caches (Barrels):** Placed **`≥300m` away from Extraction Zones** so you must push deeper into the raid. Marked by **7-block flare columns** visible up to **`80` blocks** away.
+- **`6` Locked Raid Vaults:** **`2` Armory**, **`2` Vault**, and **`2` Marked Rooms** per reset. Marked by **10-block flare columns** visible up to **`72` blocks** away. Multi-use **Extraction Keys** drop from Loot Caches (`20%`), raid mobs (`6%`), and bosses (`25%`), and trade on `/flea`.
+
+### Rotating Daily Raid Themes (`5` Sectors)
+
+| Theme | Dimension | Time & Weather | Ore / Loot Mult | Mob Buffs | Custom Mob Roster |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **Infernal Rift (Nether)** | `mining_world_nether` | Midnight · Clear | **`2.5×`** Ores & Debris | `1.40×` HP · `1.25×` DMG | Ghast, Blaze, Wither Skeleton, Piglin Brute, Magma Cube |
+| **Deep Dark Hunt (Midnight)** | `mining_world` | Midnight · Clear | **`3.0×`** Ores | `1.45×` HP · `1.25×` DMG | Wither Skeleton, Cave Spider, Creeper, Enderman, Phantom |
+| **Breeze & Phantom Storm** | `mining_world` | Midnight · Thunder | **`2.2×`** Ores | `1.35×` HP · `1.20×` DMG | Ghast, Breeze, Phantom, Stray, Skeleton |
+| **Ravager Siege (Blood Dusk)** | `mining_world` | Dusk · Rain | **`2.2×`** Ores | `1.40×` HP · `1.25×` DMG | Ravager, Vindicator, Pillager |
+| **Void Breach (The End)** | `mining_world_the_end` | Night · Clear | **`3.0×`** Bonus Loot | `1.45×` HP · `1.25×` DMG | Shulker, Enderman, Phantom, Ghast, Breeze |
+
 ### Found in Raid Rarity Chart (`421` Fixed-Build Artifacts)
 Every named raid gear piece spans **13 gear types** (Swords, Axes, Pickaxes, **Maces**, **Spears**, Bows, Crossbows, Tridents, Helmets, Chestplates, Leggings, Boots, & **Mythic Elytras**), sells **tax-free (`0%`) on `/flea`**, and always drops with the **exact same signature enchantment build**:
 
