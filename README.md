@@ -327,7 +327,8 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 ### Social & Communication
 | Command | Description |
 | :--- | :--- |
-| `/trade <message>` *(aliases `/tc`, `/tradechat`)* | Dedicated **Trade Chat** synced two-way with Discord `#trade-market` (`10s` cooldown; `/trade on\|off` to mute/unmute, `/trade chat` for sticky mode) |
+| `/trade <player>` *(or Shift + Right-Click)* | **Safe Trade GUI** (items + `⛃` cash, live partner preview, 3s lock countdown, `0%` tax, same world within `20` blocks; disabled in Extraction raid worlds; `/trade accept\|decline\|toggle`) |
+| `/tc <message>` *(alias `/tradechat`)* | Dedicated **Trade Chat** synced two-way with Discord `#trade-market` (`10s` cooldown; `/tc on\|off` to mute/unmute, `/tc chat` for sticky mode) |
 | `/party invite <player>` *(alias `/p`)* | Create/invite friends to a private party (up to 8 players): live direction & distance actionbar HUD (`/party hud`), exact coordinates (`/party coords`), private party chat (`/pc`), friendly-fire protection (`/party ff`), and fee-safe `/party summon` |
 | `/msg <player> <message>` | Send a private message |
 | `/r <message>` | Reply to the last private message |
