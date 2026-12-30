@@ -150,7 +150,7 @@ Player Orders let you post buy requests for items you need — or fulfill other 
 - **Sell Protection:** Closing `/sellgui` or running `/sellhand` / `/sellall` automatically checks active Buy Orders first, then rolling **7-day hot `/flea` demand**, holding back qualifying items and popping up a one-click **`Sell to Buy Orders Now!`** or **`★ List on /flea Now!`** option!
 - **Bidirectional Cycling:** Right-Click cycles forward and Left-Click cycles backward on **Sort** and **Create Duration** buttons.
 - **Active Limit:** Up to **50** simultaneous active orders per player.
-- **Order Tax:** **5% seller tax** (physical **Player Chest Shops (`/pshop`)** stay **0% tax**; `/flea` uses a **5% upfront listing fee** with **0% sale tax**!).
+- **Order Fee:** **5% non-refundable upfront listing fee** paid by the buyer creating the order — **0% tax for sellers delivering items!** (Matches `/flea`'s 5% upfront listing fee; physical **Player Chest Shops (`/pshop`)** stay **0% fee & tax**!)
 - **Expiry:** Unfilled orders expire after **30 days** and automatically refund the remaining funds.
 - **Announcements:** New buy orders are broadcast in chat so players can spot profitable trades immediately!
 
