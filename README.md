@@ -270,6 +270,7 @@ Owning and keeping your land paid up unlocks real bonuses:
 
 - **Playing:** Head to the Lobby Casino room and right-click any casino table to open the game menu (physical tables only — remote `/vegas` menu is disabled).
 - **Betting:** Casino games bet **`⛃` directly from your Checking balance** (no physical chips to lose or store) and pay winnings straight back to your balance (`0%` chip tax).
+- **Safe Table Limits:** **`⛃25` min** · **`⛃100` default** · **`⛃10,000` max per hand** (`±⛃50` normal click / `±⛃1,000` Shift-click; Poker blind `⛃50`). Anything parked in your **Savings Vault** (`/bank`) is never touched by casino bets.
 - **Progressive Jackpot:** Activates after 20 games played — singleplayer bets feed into a shared server-wide jackpot!
 - **Games Available:** Blackjack, Roulette, Poker, Slots/Drums, Crash, Minesweeper, Dice, Lottery, Pyramid, Stairs, Classic, Dead Man's Chest, Rock Paper Scissors, Tic-Tac-Toe, Tower, and Treasures.
 
