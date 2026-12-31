@@ -319,7 +319,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/removehome` | Delete your saved home (also `/delhome`) |
 | `/warp lobby` | Teleport to the server Lobby (free; `/back` returns once for free) |
 | `/warp market` | Teleport to the Player Market (free; `/back` returns once for free) |
-| `/resource` *(or `/warp resource`, `/quarry`)* | Free vanilla **Resource World** (`3,000×3,000`, Peaceful, PvP OFF, claims OFF, shared inventory, **resets automatically on the 1st of every month at 4:00 AM** with a 24h warning; first reset **Feb 1**) — `/vendor` & `/sell*` are disabled inside to funnel hauls into **`/orders` (0% tax)** & **`/flea`**! |
+| `/resource` *(or `/warp resource`, `/quarry`)* | **Daily Quarry Shift** (`3,000×3,000` Peaceful, PvP OFF, claims OFF, **resets 1st of every month at 4:00 AM**; first reset **Feb 1**) — Your gear is safely stored and restored on exit! Get **State-Issued Efficiency III Diamond tools** (1 shift/day, no Unbreaking), keep **Jobs XP**, and every block you pick up **auto-ships to open `/orders` (0% tax) or `/flea` under `State` (`40%` cheaper than `/vendor`!) while paying you immediately**. Track progress with **`/quarryshift`**. |
 | `/spawn` | Teleport to spawn |
 | `/back` | Return to your previous location *(one-time use per teleport; not saved after `/spawn`)* |
 | **Combat & Mob Teleport Lock** | All teleports (`/home`, `/spawn`, `/warp`, `/back`, `/tpa`, `/tpahere`, `/tpaccept`, `/resource`, `/quarry`) are **blocked for `60s`** after hitting or being hit by another player, and **blocked for `15s`** after being hit by a mob *(no fee is charged when blocked)*. |
