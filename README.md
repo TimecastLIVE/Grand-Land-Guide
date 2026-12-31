@@ -101,6 +101,7 @@ Grand Land's currency is **`⛃`** (powered by CMI Economy).
 | `/baltop` | View the richest players on the server |
 
 ### Checking & Savings Bank (`/bank`)
+- **Web Banking:** Manage balances, rates, transaction history, and instant transfers anytime at **`grandland.net` → My Dashboard → 🏦 Bank Account** *(requires `/link`)*.
 - **Rank-Scaled Free Checking Caps:** Peasant **`⛃500`**, Citizen **`⛃5,000`**, Merchant **`⛃15,000`**, Enchanter **`⛃30,000`**, Industrialist **`⛃75,000`**, Tycoon **`⛃150,000`**. Incoming overflow automatically sweeps into **Savings**.
 - **Temporary Withdrawals:** Use `/bank withdraw <amount>` anytime for big purchases or rankups — any unused excess above your Checking cap sweeps back to Savings at **`00:05`**.
 - **Active Savings Interest:** Active players earn **`+0.02%/day`** (~7.6% APY) on their first **`⛃100,000`** in Savings (max `⛃20/day`; automatically pauses if the State Reserve Pool dips below target).
