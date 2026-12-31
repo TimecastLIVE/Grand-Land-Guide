@@ -98,7 +98,7 @@ Grand Land's currency is **`⛃`** (powered by CMI Economy).
 | `/balance` | Check your Checking balance |
 | `/bank` *(aliases `/savings`, `/checking`)* | Open the **Grand Land Bank** GUI (rank-capped Checking, Savings Vault, active interest, tax overdraft & `/bank top`) |
 | `/pay <player> <amount>` | Send money to another player (works offline too) |
-| `/baltop` | View the richest players on the server |
+| `/nettop` *(aliases `/baltop`, `/bank top`)* | View the richest players by **Total Cash (Checking + Savings)** |
 
 ### Checking & Savings Bank (`/bank`)
 - **Web Banking:** Manage balances, rates, transaction history, and instant transfers anytime at **`grandland.net` → My Dashboard → 🏦 Bank Account** *(requires `/link`)*.
