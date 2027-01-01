@@ -225,6 +225,10 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 ### Inspecting a Claim
 - Hold a **Stick** and **Right-click** any block to see whether it is claimed and who owns it.
 
+### Resizing a Claim
+- **Feather (Visual):** Hold a **Feather**, **Right-click a corner block** of your existing claim, then **Right-click the new corner spot** (outward to expand, inward to shrink) and click **`[Confirm]`** if prompted.
+- **Commands:** Stand inside your claim, face the edge you want to move, and run **`/claimexpand <blocks> [all]`** or **`/claimcontract <blocks> [all]`**. Expanding charges the progressive block price for the added area; shrinking refunds **`90%`** of the scaled curve value for Citizen+ (**`100%`** for Peasants).
+
 ### Claim Limits & Costs
 | Setting | Value |
 | :--- | :--- |
@@ -240,6 +244,8 @@ Grand Land uses **GriefDefender** for 2D sky-to-bedrock land protection (`Y -64`
 | `/claiminfo` | View settings & owner for the claim you are standing in (click **`[DETAILS]`** for size, area, and corner coordinates) |
 | `/playerinfo` | Check your claim block balance (accrued, bonus, and remaining) |
 | `/claimlist` | List all of your claims and their coordinates |
+| `/claimexpand <blocks> [all]` | Expand the edge you are facing (or all 4 sides) of the claim you are standing in |
+| `/claimcontract <blocks> [all]` | Shrink the edge you are facing (or all 4 sides) of the claim you are standing in (`90%` refund / `100%` Peasant) |
 | `/trust <player> builder` | Give a player full build & container access in your claim |
 | `/trust <player> container` | Allow a player to open chests, furnaces, and doors |
 | `/trust <player> accessor` | Allow a player to use doors, buttons, levers, and beds |
