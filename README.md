@@ -330,7 +330,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | Command | Description |
 | :--- | :--- |
 | `/sethome` | Set your home (beds also set your home) |
-| `/home` | Teleport to your saved home (click chat or repeat to confirm; fee scales by rank: **Peasant `⛃5`**, **Citizen `⛃20`**, **Merchant `⛃50`**, **Enchanter `⛃100`**, **Industrialist `⛃250`**, **Tycoon `⛃500`** — **15% off** if your home is inside your own paid-up claim! **Cross-dimension surcharge:** **`2×` from the Nether**, **`3×` from the End**, and **`2×` from other non-Lobby worlds**.) |
+| `/home` | Teleport to your saved home (click chat or repeat to confirm; fee scales by rank: **Peasant `⛃5`**, **Citizen `⛃20`**, **Merchant `⛃50`**, **Enchanter `⛃100`**, **Industrialist `⛃250`**, **Tycoon `⛃500`** — **15% off** if your home is inside your own paid-up claim! **Cross-dimension surcharge:** **`2×`** whenever your `/home` is in a different dimension/world than where you are standing; **`Lobby` exempt**.) |
 | `/homecost` | View the full `/home` rank fee ladder and your current cost |
 | `/removehome` | Delete your saved home (also `/delhome`) |
 | `/warp lobby` | Teleport to the server Lobby (free; `/back` returns once for free) |
