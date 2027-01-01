@@ -358,6 +358,7 @@ Run Minecraft-specific math directly in chat using **`/calc`**!
 | `/list` | View online players |
 | `/link` *(aliases `/linkaccount`, `/weblink`)* | **1-Click Discord & Website Linking:** Click the link in chat to connect your Minecraft account to both Discord and **grandland.net** in one step (syncs Discord rank roles, unlocks `#game-chat` / `#trade-market`, website `My Dashboard`, `Activity Reports`, `Live Chat`, & `/ask` parrot!). |
 | `/discord link` | Manual Discord linking (post the 4-digit code in Discord's `#link-mc-account` channel to automatically sync your rank role, chat in `#game-chat`, & unlock Discord `!help`; `/discord unlink` to unlink) |
+| `/vote` | Vote for Grand Land on server lists (or visit the **Vote Hub** on **grandland.net**) for **`⛃75` + `100 XP`** per vote, plus milestone bonuses at **`10` votes (`⛃250`)**, **`30` votes (`⛃750`)**, and **`100` votes (`⛃2,500`)**! |
 
 ### Inventory & Quality of Life
 | Feature / Command | Description |
